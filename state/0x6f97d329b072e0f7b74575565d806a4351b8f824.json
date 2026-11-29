@@ -1,36 +1,36 @@
 {
-  "account_value": 127049.613872,
+  "account_value": 127988.122922,
   "positions": [
     {
       "coin": "BTC",
       "side": "LONG",
       "size": 10.0,
       "entry_price": 58913.9,
-      "position_value_usd": 586940.0,
+      "position_value_usd": 586490.0,
       "leverage": 22,
-      "unrealized_pnl": -2199.36083,
-      "liquidation_price": 34132.3588443544
+      "unrealized_pnl": -2649.36083,
+      "liquidation_price": 33986.9692974177
     },
     {
       "coin": "XRP",
       "side": "SHORT",
       "size": 525745.0,
       "entry_price": 0.951217,
-      "position_value_usd": 483659.11275,
+      "position_value_usd": 482770.6037,
       "leverage": 20,
-      "unrealized_pnl": 16438.96925,
-      "liquidation_price": 1.3700359643
+      "unrealized_pnl": 17327.4783,
+      "liquidation_price": 1.3701855777
     },
     {
       "coin": "kBONK",
       "side": "SHORT",
       "size": 100000000.0,
       "entry_price": 0.002479,
-      "position_value_usd": 200600.0,
+      "position_value_usd": 200100.0,
       "leverage": 10,
-      "unrealized_pnl": 47356.494334,
-      "liquidation_price": 0.0043159639
+      "unrealized_pnl": 47856.494334,
+      "liquidation_price": 0.0043204053
     }
   ],
-  "timestamp_ms": 1795950421471
+  "timestamp_ms": 1795950711631
 }
