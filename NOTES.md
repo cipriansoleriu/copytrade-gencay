@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-29
 
+### 08:26 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- CLOSED SHORT HYPE x10 — 0xe06508f3...
+- Portfolio: $10,274.27 (+2.74%)
+
 ### 07:14 UTC — Daily refresh (Job A)
 - Leaderboard: 46988 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped
