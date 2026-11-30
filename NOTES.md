@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-30
 
+### 09:07 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- CLOSED LONG SUI x10 — 0xe06508f3...
+- Portfolio: $10,222.10 (+2.22%)
+
 ### 07:14 UTC — Daily refresh (Job A)
 - Leaderboard: 47212 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
