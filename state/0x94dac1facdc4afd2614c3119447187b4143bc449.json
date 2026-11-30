@@ -1,14 +1,14 @@
 {
-  "account_value": 1894628.234934,
+  "account_value": 1894968.423186,
   "positions": [
     {
       "coin": "AVAX",
       "side": "LONG",
       "size": 19.15,
       "entry_price": 8.247,
-      "position_value_usd": 123.354725,
+      "position_value_usd": 123.258975,
       "leverage": 3,
-      "unrealized_pnl": -34.575498,
+      "unrealized_pnl": -34.671248,
       "liquidation_price": 0.0
     },
     {
@@ -16,9 +16,9 @@
       "side": "LONG",
       "size": 301285.99,
       "entry_price": 0.0655,
-      "position_value_usd": 22084.263067,
+      "position_value_usd": 22054.134468,
       "leverage": 3,
-      "unrealized_pnl": 2331.336038,
+      "unrealized_pnl": 2301.207439,
       "liquidation_price": 0.0
     },
     {
@@ -26,61 +26,71 @@
       "side": "SHORT",
       "size": 14701.9,
       "entry_price": 0.42264,
-      "position_value_usd": 6145.541219,
+      "position_value_usd": 6128.634034,
       "leverage": 3,
-      "unrealized_pnl": 68.143286,
-      "liquidation_price": 116.5815613061
+      "unrealized_pnl": 85.050471,
+      "liquidation_price": 116.5962057171
     },
     {
       "coin": "FARTCOIN",
       "side": "SHORT",
       "size": 363082.2,
       "entry_price": 0.08337,
-      "position_value_usd": 29159.131482,
+      "position_value_usd": 29086.515042,
       "leverage": 3,
-      "unrealized_pnl": 1113.058719,
-      "liquidation_price": 5.0079817804
+      "unrealized_pnl": 1185.675159,
+      "liquidation_price": 5.0084517812
+    },
+    {
+      "coin": "TRUMP",
+      "side": "LONG",
+      "size": 3252.6,
+      "entry_price": 0.75686,
+      "position_value_usd": 2423.187,
+      "leverage": 3,
+      "unrealized_pnl": -38.575836,
+      "liquidation_price": 0.0
     },
     {
       "coin": "PUMP",
       "side": "SHORT",
       "size": 770402.0,
       "entry_price": 0.002543,
-      "position_value_usd": 2063.136556,
+      "position_value_usd": 2061.595752,
       "leverage": 3,
-      "unrealized_pnl": -104.00427,
-      "liquidation_price": 2.3250368606
+      "unrealized_pnl": -102.463466,
+      "liquidation_price": 2.3253506248
     },
     {
       "coin": "XPL",
       "side": "SHORT",
       "size": 2794258.0,
       "entry_price": 0.045672,
-      "position_value_usd": 126143.983152,
+      "position_value_usd": 125920.442512,
       "leverage": 3,
-      "unrealized_pnl": 1475.43469,
-      "liquidation_price": 0.6854391735
+      "unrealized_pnl": 1698.97533,
+      "liquidation_price": 0.6854462325
     },
     {
       "coin": "MON",
       "side": "SHORT",
       "size": 3684529.0,
       "entry_price": 0.010603,
-      "position_value_usd": 33385.517269,
+      "position_value_usd": 33263.927812,
       "leverage": 3,
-      "unrealized_pnl": 5685.143484,
-      "liquidation_price": 0.4725734096
+      "unrealized_pnl": 5806.732941,
+      "liquidation_price": 0.472603432
     },
     {
       "coin": "LIT",
       "side": "LONG",
       "size": 1808.0,
       "entry_price": 2.565435,
-      "position_value_usd": 5125.3184,
+      "position_value_usd": 5098.928832,
       "leverage": 3,
-      "unrealized_pnl": 487.0112,
+      "unrealized_pnl": 460.621632,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796059013674
+  "timestamp_ms": 1796059330568
 }
