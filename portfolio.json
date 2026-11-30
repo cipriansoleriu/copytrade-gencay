@@ -1,5 +1,5 @@
 {
-  "cash": 259.12528910496343,
+  "cash": 283.31335259873833,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3213,17 +3213,6 @@
       "margin": 17.395143817400925,
       "leverage": 3,
       "opened_at": "2026-11-27T05:56:45.347312+00:00"
-    },
-    "0xefba0f56eef05f6a7d614ce519d2e284b46d3583:MET:SHORT": {
-      "trader": "0xefba0f56eef05f6a7d614ce519d2e284b46d3583",
-      "coin": "MET",
-      "side": "SHORT",
-      "size": 259.01961074582897,
-      "entry_price": 0.1913992525,
-      "notional": 49.57615987959264,
-      "margin": 16.525386626530878,
-      "leverage": 3,
-      "opened_at": "2026-11-28T07:17:15.131027+00:00"
     },
     "0x94dac1facdc4afd2614c3119447187b4143bc449:AVAX:LONG": {
       "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
@@ -142545,7 +142534,12 @@
       "ts": "2026-11-30T18:26:50.787564+00:00",
       "equity": 10265.649618718076,
       "cash": 259.12528910496343
+    },
+    {
+      "ts": "2026-11-30T18:32:34.111127+00:00",
+      "equity": 10264.28046021207,
+      "cash": 283.31335259873833
     }
   ],
-  "last_processed_signal_index": 1828
+  "last_processed_signal_index": 1829
 }
