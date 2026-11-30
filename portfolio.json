@@ -1,5 +1,5 @@
 {
-  "cash": 278.1139861293608,
+  "cash": 272.76346221575096,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3235,17 +3235,6 @@
       "margin": 15.699117295204337,
       "leverage": 3,
       "opened_at": "2026-11-28T07:17:15.131047+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:BLUR:LONG": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "BLUR",
-      "side": "LONG",
-      "size": 6329.812346669179,
-      "entry_price": 0.0070685324999999995,
-      "notional": 44.74248429133235,
-      "margin": 14.914161430444118,
-      "leverage": 3,
-      "opened_at": "2026-11-28T07:17:15.131053+00:00"
     },
     "0x94dac1facdc4afd2614c3119447187b4143bc449:ACE:LONG": {
       "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
@@ -142215,7 +142204,12 @@
       "ts": "2026-11-30T12:56:52.710983+00:00",
       "equity": 10194.859060483192,
       "cash": 278.1139861293608
+    },
+    {
+      "ts": "2026-11-30T13:02:29.936075+00:00",
+      "equity": 10189.554520270582,
+      "cash": 272.76346221575096
     }
   ],
-  "last_processed_signal_index": 1824
+  "last_processed_signal_index": 1825
 }
