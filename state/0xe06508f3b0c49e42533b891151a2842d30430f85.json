@@ -1,56 +1,56 @@
 {
-  "account_value": 100061.112428,
+  "account_value": 100523.284055,
   "positions": [
     {
       "coin": "ZRO",
       "side": "SHORT",
       "size": 148451.3,
       "entry_price": 1.06606,
-      "position_value_usd": 161515.0144,
+      "position_value_usd": 161448.211315,
       "leverage": 5,
-      "unrealized_pnl": -3256.42259,
-      "liquidation_price": 1.9350354285
+      "unrealized_pnl": -3189.619505,
+      "liquidation_price": 1.9339489685
     },
     {
       "coin": "ADA",
       "side": "LONG",
       "size": 81451.0,
       "entry_price": 0.14424,
-      "position_value_usd": 11620.61417,
+      "position_value_usd": 11635.27535,
       "leverage": 10,
-      "unrealized_pnl": -127.94727,
+      "unrealized_pnl": -113.28609,
       "liquidation_price": 0.0
     },
     {
       "coin": "NEAR",
       "side": "SHORT",
-      "size": 72388.7,
-      "entry_price": 2.95431,
-      "position_value_usd": 212627.32851,
+      "size": 74779.7,
+      "entry_price": 2.9535,
+      "position_value_usd": 219696.028427,
       "leverage": 10,
-      "unrealized_pnl": 1231.81407,
-      "liquidation_price": 4.7570770745
+      "unrealized_pnl": 1166.353153,
+      "liquidation_price": 4.6981780165
     },
     {
       "coin": "ETC",
       "side": "SHORT",
       "size": 5796.16,
       "entry_price": 5.8684,
-      "position_value_usd": 32704.253184,
+      "position_value_usd": 32716.42512,
       "leverage": 5,
-      "unrealized_pnl": 1310.007101,
-      "liquidation_price": 27.3366787121
+      "unrealized_pnl": 1297.835165,
+      "liquidation_price": 27.3224776935
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 495.27,
       "entry_price": 729.0142,
-      "position_value_usd": 380040.4818,
+      "position_value_usd": 379825.732728,
       "leverage": 10,
-      "unrealized_pnl": -18981.5832,
-      "liquidation_price": 1033.3187524265
+      "unrealized_pnl": -18766.834128,
+      "liquidation_price": 1032.6852967568
     }
   ],
-  "timestamp_ms": 1796068628670
+  "timestamp_ms": 1796068919537
 }
