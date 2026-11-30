@@ -23801,5 +23801,31 @@
     "leverage": 5,
     "unrealized_pnl": -154.01532,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-11-30T18:57:08.038961+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "LIT",
+    "side": "LONG",
+    "size": 487.0,
+    "entry_price": 2.565435,
+    "position_value_usd": 1441.703599,
+    "leverage": 3,
+    "unrealized_pnl": 192.336561,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-11-30T18:57:08.930675+00:00",
+    "trader": "0xb3e475368ed0fa0ad23c04de0423d48a0758806f",
+    "type": "CLOSED",
+    "coin": "XTEN",
+    "side": "SHORT",
+    "size": 321405.0,
+    "entry_price": 0.128916,
+    "position_value_usd": 42030.13185,
+    "leverage": 1,
+    "unrealized_pnl": -595.789959,
+    "liquidation_price": 0.2248354477
   }
 ]

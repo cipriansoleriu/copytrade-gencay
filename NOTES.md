@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-30
 
+### 18:57 UTC — Position poll (Job B)
+- 2 signals (1 applied to the paper book)
+- CLOSED LONG LIT x3 — 0x94dac1fa...
+- CLOSED SHORT XTEN x1 — 0xb3e47536...
+- Portfolio: $10,260.32 (+2.60%)
+
 ### 18:51 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED LONG XMR x5 — 0x880ac484...
