@@ -1,36 +1,36 @@
 {
-  "account_value": 170785.10182,
+  "account_value": 167588.43452,
   "positions": [
     {
       "coin": "PENDLE",
       "side": "SHORT",
       "size": 10000.0,
       "entry_price": 1.2296,
-      "position_value_usd": 12284.0,
+      "position_value_usd": 12350.0,
       "leverage": 5,
-      "unrealized_pnl": 12.0,
-      "liquidation_price": 51.7607733575
+      "unrealized_pnl": -54.0,
+      "liquidation_price": 51.6727386575
     },
     {
       "coin": "ETHFI",
       "side": "SHORT",
       "size": 30170.0,
       "entry_price": 0.46255,
-      "position_value_usd": 13655.2437,
+      "position_value_usd": 13737.0044,
       "leverage": 5,
-      "unrealized_pnl": 299.8898,
-      "liquidation_price": 17.2018222498
+      "unrealized_pnl": 218.1291,
+      "liquidation_price": 17.173165097
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 24300.0,
       "entry_price": 73.4013,
-      "position_value_usd": 1678619.7,
+      "position_value_usd": 1684476.0,
       "leverage": 10,
-      "unrealized_pnl": 105034.188447,
-      "liquidation_price": 90.8644637246
+      "unrealized_pnl": 99177.888447,
+      "liquidation_price": 91.0646649121
     }
   ],
-  "timestamp_ms": 1796093195892
+  "timestamp_ms": 1796093518000
 }
