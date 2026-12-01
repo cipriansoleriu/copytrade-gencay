@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-01
 
+### 09:47 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED SHORT SOPH x1 — 0xb3e47536...
+- Portfolio: $10,348.64 (+3.49%)
+
 ### 09:32 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED SHORT XMR x5 — 0x880ac484...
