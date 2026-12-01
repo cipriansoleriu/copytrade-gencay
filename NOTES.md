@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-01
 
+### 07:14 UTC — Daily refresh (Job A)
+- Leaderboard: 47384 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0xa445a0a15b1d50fa0c4bfe6796d9447e0da5329d
+-   +0xa98143608a6846453c88f29506d64a8b85532e65
+-   +0xd260b2216b735277da6771564a01c04856e78321
+-   +0x37b81ab9e3ab04b9e3738e4891621205aaa31fd5
+-   -0x03ef8f736498047c3349bb2c18311d1bb4a79054
+-   -0x4ba3979955f52158c0e4e3378b18985475182ce2
+-   -0xfce053a5e461683454bf37ad66d20344c0e3f4c0
+-   -0x484bc1608211d0604bf70bae72792a56884562f8
+- #1 0xa445a0a1... acc=$11,603,788 month=$675,062 edge=26bps
+- #2 0x5f94a519... acc=$7,120,097 month=$1,113,139 edge=1340bps
+- #3 0xa9814360... acc=$8,777,210 month=$1,731,768 edge=2201bps
+- #4 0xd260b221... acc=$12,925,977 month=$420,316 edge=111bps
+- #5 0x37b81ab9... acc=$12,305,914 month=$5,559,455 edge=621bps
+- Current positions across the shortlist:
+-   0xa445a0a1... no open positions
+-   0x5f94a519... 19 positions: SHORT ATOM x5, SHORT ARB x10, SHORT SUI x10, SHORT XRP x20, SHORT APT x10, SHORT DOT x10, SHORT ADA x10, LONG NEAR x10, SHORT ONDO x9, LONG ETHFI x5, LONG ENA x10, LONG GRASS x3, LONG HYPE x10, SHORT TRUMP x8, LONG SYRUP x3, LONG PUMP x10, SHORT WLFI x5, LONG ZEC x10, LONG LIT x5
+-   0xa9814360... 6 positions: SHORT SOL x20, SHORT ZRO x5, LONG NEAR x10, SHORT HYPE x10, SHORT MON x5, SHORT LIT x5
+-   0xd260b221... no open positions
+-   0x37b81ab9... 3 positions: SHORT BTC x20, LONG ETH x20, SHORT HYPE x10
+
 ### 04:22 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED LONG ADA x10 — 0xe06508f3...
