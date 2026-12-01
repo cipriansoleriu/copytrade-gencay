@@ -1,56 +1,66 @@
 {
-  "account_value": 997731.900618,
+  "account_value": 1002349.804674,
   "positions": [
+    {
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.46807,
+      "entry_price": 59964.0,
+      "position_value_usd": 28066.88141,
+      "leverage": 40,
+      "unrealized_pnl": -0.46807,
+      "liquidation_price": 0.0
+    },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 646.1115,
       "entry_price": 1575.39,
-      "position_value_usd": 1081719.8733,
+      "position_value_usd": 1074806.48025,
       "leverage": 25,
-      "unrealized_pnl": -63839.73983,
-      "liquidation_price": 2770.9984862626
+      "unrealized_pnl": -56926.34678,
+      "liquidation_price": 2769.243639214
     },
     {
       "coin": "SUI",
       "side": "SHORT",
       "size": 1262750.4,
       "entry_price": 0.63838,
-      "position_value_usd": 851598.86976,
+      "position_value_usd": 846611.00568,
       "leverage": 10,
-      "unrealized_pnl": -45473.127776,
-      "liquidation_price": 1.2195646301
+      "unrealized_pnl": -40485.263696,
+      "liquidation_price": 1.2200608261
     },
     {
       "coin": "NEAR",
       "side": "SHORT",
       "size": 145632.9,
       "entry_price": 2.85259,
-      "position_value_usd": 469029.686727,
+      "position_value_usd": 466957.33056,
       "leverage": 10,
-      "unrealized_pnl": -53597.525487,
-      "liquidation_price": 7.9476309368
+      "unrealized_pnl": -51525.16932,
+      "liquidation_price": 7.9719529105
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13140536.0,
       "entry_price": 0.1122,
-      "position_value_usd": 1013201.02828,
+      "position_value_usd": 1014291.692768,
       "leverage": 3,
-      "unrealized_pnl": -461171.510734,
-      "liquidation_price": 0.0110960764
+      "unrealized_pnl": -460080.846246,
+      "liquidation_price": 0.0106407278
     },
     {
       "coin": "HYPE",
       "side": "LONG",
       "size": 45009.97,
       "entry_price": 52.5944,
-      "position_value_usd": 3049515.48744,
+      "position_value_usd": 3039073.1744,
       "leverage": 10,
-      "unrealized_pnl": 682241.841745,
-      "liquidation_price": 50.8475067473
+      "unrealized_pnl": 671799.528705,
+      "liquidation_price": 50.4776388713
     }
   ],
-  "timestamp_ms": 1796164346819
+  "timestamp_ms": 1796164630067
 }
