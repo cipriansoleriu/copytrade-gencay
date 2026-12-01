@@ -4,6 +4,13 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-01
 
+### 07:16 UTC — Position poll (Job B)
+- 3 signals (3 applied to the paper book)
+- NEW SHORT BTC x20 — 0x37b81ab9...
+- NEW LONG ETH x20 — 0x37b81ab9...
+- NEW SHORT HYPE x10 — 0x37b81ab9...
+- Portfolio: $10,339.19 (+3.39%)
+
 ### 07:14 UTC — Daily refresh (Job A)
 - Leaderboard: 47384 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
