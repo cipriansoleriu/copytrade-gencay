@@ -1,36 +1,46 @@
 {
-  "account_value": 429898.696673,
+  "account_value": 421040.799166,
   "positions": [
     {
       "coin": "ENA",
       "side": "LONG",
       "size": 2499996.0,
       "entry_price": 0.180487,
-      "position_value_usd": 274054.561512,
+      "position_value_usd": 274049.56152,
       "leverage": 10,
-      "unrealized_pnl": -177163.863836,
-      "liquidation_price": 0.0100126584
+      "unrealized_pnl": -177168.863828,
+      "liquidation_price": 0.0110438893
     },
     {
       "coin": "GRASS",
       "side": "LONG",
       "size": 2700000.0,
       "entry_price": 0.38833,
-      "position_value_usd": 1035774.0,
+      "position_value_usd": 1037340.0,
       "leverage": 3,
-      "unrealized_pnl": -12717.681779,
-      "liquidation_price": 0.2784769744
+      "unrealized_pnl": -11151.681779,
+      "liquidation_price": 0.2801476052
+    },
+    {
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 78.6,
+      "entry_price": 852.5469,
+      "position_value_usd": 66945.978,
+      "leverage": 10,
+      "unrealized_pnl": -64.2159,
+      "liquidation_price": 0.0
     },
     {
       "coin": "AERO",
       "side": "LONG",
       "size": 300000.0,
       "entry_price": 0.459278,
-      "position_value_usd": 122778.0,
+      "position_value_usd": 122403.0,
       "leverage": 3,
-      "unrealized_pnl": -15005.503299,
+      "unrealized_pnl": -15380.503299,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796127123231
+  "timestamp_ms": 1796127418073
 }
