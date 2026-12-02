@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-02
 
+### 07:16 UTC — Position poll (Job B)
+- 2 signals (2 applied to the paper book)
+- NEW SHORT BTC x20 — 0x519c721d...
+- NEW SHORT AVAX x10 — 0x558072be...
+- Portfolio: $10,375.96 (+3.76%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 47358 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped
