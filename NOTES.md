@@ -4,6 +4,13 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-02
 
+### 22:36 UTC — Position poll (Job B)
+- 3 signals (3 applied to the paper book)
+- NEW SHORT BTC x20 — 0x558072be...
+- NEW SHORT SOL x20 — 0x558072be...
+- NEW SHORT ZEC x10 — 0x558072be...
+- Portfolio: $10,433.34 (+4.33%)
+
 ### 19:07 UTC — Position poll (Job B)
 - 1 signals (1 applied to the paper book)
 - CLOSED SHORT APE x2 — 0x2b3349ff...
