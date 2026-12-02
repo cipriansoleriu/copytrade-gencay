@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-02
+
+### 01:42 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED SHORT APT x3 — 0x94dac1fa...
+- Portfolio: $10,367.30 (+3.67%)
+
 ## 2026-12-01
 
 ### 23:56 UTC — Position poll (Job B)
