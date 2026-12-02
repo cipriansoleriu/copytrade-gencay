@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-02
 
+### 19:07 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- CLOSED SHORT APE x2 — 0x2b3349ff...
+- Portfolio: $10,428.67 (+4.29%)
+
 ### 16:22 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED LONG TRUMP x3 — 0x94dac1fa...
