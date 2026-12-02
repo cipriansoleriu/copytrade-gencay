@@ -1,34 +1,34 @@
 {
-  "account_value": 747090.7969,
+  "account_value": 738608.967581,
   "positions": [
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 0.01,
       "entry_price": 84.9189,
-      "position_value_usd": 0.720311,
+      "position_value_usd": 0.72013,
       "leverage": 20,
-      "unrealized_pnl": 0.128878,
-      "liquidation_price": 103082047.54224391
+      "unrealized_pnl": 0.129059,
+      "liquidation_price": 102314925.49658538
     },
     {
       "coin": "AAVE",
       "side": "LONG",
       "size": 43303.83,
       "entry_price": 77.3532,
-      "position_value_usd": 4152187.73955,
+      "position_value_usd": 4147597.53357,
       "leverage": 10,
-      "unrealized_pnl": 802497.698755,
-      "liquidation_price": 70.2013534936
+      "unrealized_pnl": 797907.492775,
+      "liquidation_price": 70.2864876942
     },
     {
       "coin": "ZRO",
       "side": "LONG",
       "size": 905028.5,
       "entry_price": 1.05263,
-      "position_value_usd": 965303.3981,
+      "position_value_usd": 961411.77555,
       "leverage": 5,
-      "unrealized_pnl": 12641.008188,
+      "unrealized_pnl": 8749.385638,
       "liquidation_price": 0.0
     },
     {
@@ -36,9 +36,9 @@
       "side": "LONG",
       "size": 0.01,
       "entry_price": 32.7375,
-      "position_value_usd": 0.66399,
+      "position_value_usd": 0.66302,
       "leverage": 10,
-      "unrealized_pnl": 0.336615,
+      "unrealized_pnl": 0.335645,
       "liquidation_price": 0.0
     },
     {
@@ -52,5 +52,5 @@
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796229130635
+  "timestamp_ms": 1796229431376
 }
