@@ -25075,5 +25075,31 @@
     "leverage": 20,
     "unrealized_pnl": 28034.351888,
     "liquidation_price": 105880.9666665432
+  },
+  {
+    "ts": "2026-12-03T10:02:36.907163+00:00",
+    "trader": "0x6f97d329b072e0f7b74575565d806a4351b8f824",
+    "type": "CLOSED",
+    "coin": "XRP",
+    "side": "SHORT",
+    "size": 525745.0,
+    "entry_price": 0.951217,
+    "position_value_usd": 461183.514,
+    "leverage": 20,
+    "unrealized_pnl": 38914.568,
+    "liquidation_price": 1.2667382653
+  },
+  {
+    "ts": "2026-12-03T10:02:38.469029+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "NEAR",
+    "side": "LONG",
+    "size": 0.3,
+    "entry_price": 3.04098,
+    "position_value_usd": 0.9225,
+    "leverage": 3,
+    "unrealized_pnl": 0.010205,
+    "liquidation_price": 0.0
   }
 ]
