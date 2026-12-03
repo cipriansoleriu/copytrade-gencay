@@ -1,5 +1,5 @@
 {
-  "cash": 1337.0210025604351,
+  "cash": 1351.890468428905,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3147,17 +3147,6 @@
       "margin": 15.699117295204337,
       "leverage": 3,
       "opened_at": "2026-11-28T07:17:15.131047+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:ETHFI:SHORT": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "ETHFI",
-      "side": "SHORT",
-      "size": 92.0070421749874,
-      "entry_price": 0.43888045000000003,
-      "notional": 40.380092072927454,
-      "margin": 13.460030690975819,
-      "leverage": 3,
-      "opened_at": "2026-11-28T07:17:15.131062+00:00"
     },
     "0x94dac1facdc4afd2614c3119447187b4143bc449:XPL:SHORT": {
       "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
@@ -146467,7 +146456,12 @@
       "ts": "2026-12-03T12:32:16.841619+00:00",
       "equity": 10364.380689847509,
       "cash": 1337.0210025604351
+    },
+    {
+      "ts": "2026-12-03T12:37:17.586764+00:00",
+      "equity": 10358.417385033998,
+      "cash": 1351.890468428905
     }
   ],
-  "last_processed_signal_index": 1937
+  "last_processed_signal_index": 1938
 }
