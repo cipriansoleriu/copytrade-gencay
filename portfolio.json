@@ -1,5 +1,5 @@
 {
-  "cash": 231.33178393311576,
+  "cash": 208.77693499963695,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3279,6 +3279,28 @@
       "margin": 13.08322769354148,
       "leverage": 3,
       "opened_at": "2026-12-02T22:36:57.961690+00:00"
+    },
+    "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6:ETH:SHORT": {
+      "trader": "0x28bbaaa5b431ed61ea6a9b3394f76616e00cfca6",
+      "coin": "ETH",
+      "side": "SHORT",
+      "size": 0.021879392565334103,
+      "entry_price": 1585.956625,
+      "notional": 34.699767589967365,
+      "margin": 11.566589196655789,
+      "leverage": 3,
+      "opened_at": "2026-12-03T07:17:07.142572+00:00"
+    },
+    "0x060fa9a0b114e294ce551c95d6657b52b2aa5d04:BTC:SHORT": {
+      "trader": "0x060fa9a0b114e294ce551c95d6657b52b2aa5d04",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.0005835688665326355,
+      "entry_price": 56488.24175,
+      "notional": 32.964779210469,
+      "margin": 10.988259736822998,
+      "leverage": 3,
+      "opened_at": "2026-12-03T07:17:07.142592+00:00"
     }
   },
   "equity_history": [
@@ -146136,7 +146158,12 @@
       "ts": "2026-12-03T07:12:33.921137+00:00",
       "equity": 10420.499823487407,
       "cash": 231.33178393311576
+    },
+    {
+      "ts": "2026-12-03T07:17:07.142667+00:00",
+      "equity": 10408.233528947654,
+      "cash": 208.77693499963695
     }
   ],
-  "last_processed_signal_index": 1926
+  "last_processed_signal_index": 1928
 }
