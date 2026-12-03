@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-03
 
+### 15:22 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED LONG BTC x40 — 0x03ef8f73...
+- Portfolio: $10,308.69 (+3.09%)
+
 ### 14:17 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED SHORT SOL x3 — 0x94dac1fa...
