@@ -1,24 +1,24 @@
 {
-  "account_value": 709001.185243,
+  "account_value": 717972.736257,
   "positions": [
     {
       "coin": "BNB",
       "side": "SHORT",
       "size": 1000.0,
       "entry_price": 562.837,
-      "position_value_usd": 562900.0,
+      "position_value_usd": 562760.0,
       "leverage": 10,
-      "unrealized_pnl": -62.40906,
-      "liquidation_price": 4671.1359543155
+      "unrealized_pnl": 77.59094,
+      "liquidation_price": 4679.3354669127
     },
     {
       "coin": "MNT",
       "side": "LONG",
       "size": 120000.0,
       "entry_price": 0.99279,
-      "position_value_usd": 45799.2,
+      "position_value_usd": 45860.4,
       "leverage": 5,
-      "unrealized_pnl": -73335.8406,
+      "unrealized_pnl": -73274.6406,
       "liquidation_price": 0.0
     },
     {
@@ -26,20 +26,20 @@
       "side": "SHORT",
       "size": 367406.0,
       "entry_price": 0.290832,
-      "position_value_usd": 27977.599494,
+      "position_value_usd": 27952.24848,
       "leverage": 3,
-      "unrealized_pnl": 78875.847916,
-      "liquidation_price": 10.3346436114
+      "unrealized_pnl": 78901.19893,
+      "liquidation_price": 10.3559595889
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 15000.0,
       "entry_price": 61.8371,
-      "position_value_usd": 963240.0,
+      "position_value_usd": 960345.0,
       "leverage": 10,
-      "unrealized_pnl": -35682.697563,
-      "liquidation_price": 343.4035904601
+      "unrealized_pnl": -32787.697563,
+      "liquidation_price": 343.7925881653
     },
     {
       "coin": "USUAL",
@@ -56,11 +56,11 @@
       "side": "SHORT",
       "size": 585000.0,
       "entry_price": 3.497095,
-      "position_value_usd": 1567449.0,
+      "position_value_usd": 1561599.0,
       "leverage": 3,
-      "unrealized_pnl": 478351.943853,
-      "liquidation_price": 9.5126627036
+      "unrealized_pnl": 484201.943853,
+      "liquidation_price": 9.5169074026
     }
   ],
-  "timestamp_ms": 1796262139987
+  "timestamp_ms": 1796262418873
 }
