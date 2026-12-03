@@ -25218,5 +25218,57 @@
     "leverage": 3,
     "unrealized_pnl": -0.726,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-03T13:06:52.369154+00:00",
+    "trader": "0x558072bed86151b5f992144785e4c4f8059f9c55",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 5.0591,
+    "entry_price": 59122.7,
+    "position_value_usd": 260867.4324,
+    "leverage": 20,
+    "unrealized_pnl": 38240.4974,
+    "liquidation_price": 1703636.2071479557
+  },
+  {
+    "ts": "2026-12-03T13:06:52.369154+00:00",
+    "trader": "0x558072bed86151b5f992144785e4c4f8059f9c55",
+    "type": "CLOSED",
+    "coin": "SOL",
+    "side": "SHORT",
+    "size": 2793.88,
+    "entry_price": 71.1741,
+    "position_value_usd": 177816.4926,
+    "leverage": 20,
+    "unrealized_pnl": 21035.59883,
+    "liquidation_price": 3018.7009409022
+  },
+  {
+    "ts": "2026-12-03T13:06:52.369154+00:00",
+    "trader": "0x558072bed86151b5f992144785e4c4f8059f9c55",
+    "type": "CLOSED",
+    "coin": "AVAX",
+    "side": "SHORT",
+    "size": 7668.2,
+    "entry_price": 6.5258,
+    "position_value_usd": 45601.25176,
+    "leverage": 10,
+    "unrealized_pnl": 4440.251851,
+    "liquidation_price": 1056.9755364232
+  },
+  {
+    "ts": "2026-12-03T13:06:52.369154+00:00",
+    "trader": "0x558072bed86151b5f992144785e4c4f8059f9c55",
+    "type": "CLOSED",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 128.2,
+    "entry_price": 776.2965,
+    "position_value_usd": 91110.458,
+    "leverage": 10,
+    "unrealized_pnl": 8410.754,
+    "liquidation_price": 63577.2934059282
   }
 ]
