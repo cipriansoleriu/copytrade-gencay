@@ -1,5 +1,5 @@
 {
-  "cash": 248.58132617728805,
+  "cash": 259.0763366270526,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3202,17 +3202,6 @@
       "margin": 13.460030690975819,
       "leverage": 3,
       "opened_at": "2026-11-28T07:17:15.131062+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:FARTCOIN:SHORT": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "FARTCOIN",
-      "side": "SHORT",
-      "size": 486.50370906433153,
-      "entry_price": 0.078850555,
-      "notional": 38.361087469281074,
-      "margin": 12.787029156427025,
-      "leverage": 3,
-      "opened_at": "2026-11-28T07:17:15.131067+00:00"
     },
     "0x94dac1facdc4afd2614c3119447187b4143bc449:XPL:SHORT": {
       "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
@@ -145770,7 +145759,12 @@
       "ts": "2026-12-03T00:22:05.928756+00:00",
       "equity": 10471.387915837588,
       "cash": 248.58132617728805
+    },
+    {
+      "ts": "2026-12-03T00:26:55.891267+00:00",
+      "equity": 10480.907539543572,
+      "cash": 259.0763366270526
     }
   ],
-  "last_processed_signal_index": 1914
+  "last_processed_signal_index": 1915
 }
