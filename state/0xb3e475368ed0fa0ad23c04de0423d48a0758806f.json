@@ -1,24 +1,24 @@
 {
-  "account_value": 720811.757384,
+  "account_value": 719310.72122,
   "positions": [
     {
       "coin": "BNB",
       "side": "SHORT",
       "size": 1000.0,
       "entry_price": 562.837,
-      "position_value_usd": 562660.0,
+      "position_value_usd": 563390.0,
       "leverage": 10,
-      "unrealized_pnl": 177.59094,
-      "liquidation_price": 4682.4924490736
+      "unrealized_pnl": -552.40906,
+      "liquidation_price": 4689.7895935445
     },
     {
       "coin": "MNT",
       "side": "LONG",
       "size": 120000.0,
       "entry_price": 0.99279,
-      "position_value_usd": 45852.0,
+      "position_value_usd": 45834.0,
       "leverage": 5,
-      "unrealized_pnl": -73283.0406,
+      "unrealized_pnl": -73301.0406,
       "liquidation_price": 0.0
     },
     {
@@ -26,20 +26,20 @@
       "side": "SHORT",
       "size": 367406.0,
       "entry_price": 0.290832,
-      "position_value_usd": 27783.976532,
+      "position_value_usd": 27818.512696,
       "leverage": 3,
-      "unrealized_pnl": 79069.470878,
-      "liquidation_price": 10.3638481678
+      "unrealized_pnl": 79034.934714,
+      "liquidation_price": 10.380880282
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 15000.0,
       "entry_price": 61.8371,
-      "position_value_usd": 957495.0,
+      "position_value_usd": 958915.5,
       "leverage": 10,
-      "unrealized_pnl": -29937.697563,
-      "liquidation_price": 343.829742475
+      "unrealized_pnl": -31358.197563,
+      "liquidation_price": 344.3854176444
     },
     {
       "coin": "USUAL",
@@ -56,11 +56,11 @@
       "side": "SHORT",
       "size": 585000.0,
       "entry_price": 3.497095,
-      "position_value_usd": 1561950.0,
+      "position_value_usd": 1561248.0,
       "leverage": 3,
-      "unrealized_pnl": 483850.943853,
-      "liquidation_price": 9.5230671235
+      "unrealized_pnl": 484552.943853,
+      "liquidation_price": 9.5331497326
     }
   ],
-  "timestamp_ms": 1796262719598
+  "timestamp_ms": 1796262995682
 }
