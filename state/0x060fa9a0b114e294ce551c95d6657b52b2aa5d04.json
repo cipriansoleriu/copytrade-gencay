@@ -1,5 +1,16 @@
 {
-  "account_value": 0.0,
-  "positions": [],
-  "timestamp_ms": 1796305938991
+  "account_value": 16455.9,
+  "positions": [
+    {
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 3.0,
+      "entry_price": 52754.0,
+      "position_value_usd": 157596.0,
+      "leverage": 20,
+      "unrealized_pnl": 666.0,
+      "liquidation_price": 91365.0312016461
+    }
+  ],
+  "timestamp_ms": 1796306227103
 }
