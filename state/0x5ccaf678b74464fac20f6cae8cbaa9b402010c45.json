@@ -1,66 +1,66 @@
 {
-  "account_value": 532967.439404,
+  "account_value": 524689.829743,
   "positions": [
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 1000.0,
       "entry_price": 1758.0,
-      "position_value_usd": 1551440.0,
+      "position_value_usd": 1559600.0,
       "leverage": 10,
-      "unrealized_pnl": 206560.0,
-      "liquidation_price": 2130.6265862755
+      "unrealized_pnl": 198400.0,
+      "liquidation_price": 2128.1846514941
     },
     {
       "coin": "ARB",
       "side": "SHORT",
       "size": 1057889.3,
       "entry_price": 0.16927,
-      "position_value_usd": 129877.069361,
+      "position_value_usd": 130882.064196,
       "leverage": 10,
-      "unrealized_pnl": 49201.844074,
-      "liquidation_price": 0.6546199753
+      "unrealized_pnl": 48196.849239,
+      "liquidation_price": 0.645834531
     },
     {
       "coin": "SUI",
       "side": "SHORT",
       "size": 700000.0,
       "entry_price": 0.70094,
-      "position_value_usd": 427112.0,
+      "position_value_usd": 431347.0,
       "leverage": 10,
-      "unrealized_pnl": 63548.603083,
-      "liquidation_price": 1.4139291401
+      "unrealized_pnl": 59313.603083,
+      "liquidation_price": 1.4052662511
     },
     {
       "coin": "AAVE",
       "side": "SHORT",
       "size": 569.47,
       "entry_price": 131.7,
-      "position_value_usd": 49608.24011,
+      "position_value_usd": 50106.52636,
       "leverage": 8,
-      "unrealized_pnl": 25390.98979,
-      "liquidation_price": 1075.1165789343
+      "unrealized_pnl": 24892.70354,
+      "liquidation_price": 1057.9063025219
     },
     {
       "coin": "ENA",
       "side": "SHORT",
       "size": 846024.0,
       "entry_price": 0.1773,
-      "position_value_usd": 80639.623584,
+      "position_value_usd": 81505.95216,
       "leverage": 9,
-      "unrealized_pnl": 69360.818686,
-      "liquidation_price": 0.7603543418
+      "unrealized_pnl": 68494.49011,
+      "liquidation_price": 0.7492049019
     },
     {
       "coin": "VVV",
       "side": "LONG",
       "size": 13000.0,
       "entry_price": 16.3973,
-      "position_value_usd": 287456.0,
+      "position_value_usd": 293943.0,
       "leverage": 3,
-      "unrealized_pnl": 74289.807116,
+      "unrealized_pnl": 80776.807116,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796411221402
+  "timestamp_ms": 1796411540132
 }
