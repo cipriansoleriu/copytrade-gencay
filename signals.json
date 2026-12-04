@@ -25504,5 +25504,31 @@
     "leverage": 3,
     "unrealized_pnl": 14.489976,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-04T00:32:30.185086+00:00",
+    "trader": "0x7facb3ec0415d6605e0cf5dff744f1108224ff4d",
+    "type": "CLOSED",
+    "coin": "PENDLE",
+    "side": "SHORT",
+    "size": 10000.0,
+    "entry_price": 1.2296,
+    "position_value_usd": 11511.0,
+    "leverage": 5,
+    "unrealized_pnl": 785.0,
+    "liquidation_price": 53.8024841164
+  },
+  {
+    "ts": "2026-12-04T00:32:30.185086+00:00",
+    "trader": "0x7facb3ec0415d6605e0cf5dff744f1108224ff4d",
+    "type": "CLOSED",
+    "coin": "ETHFI",
+    "side": "SHORT",
+    "size": 30170.0,
+    "entry_price": 0.46255,
+    "position_value_usd": 13220.494,
+    "leverage": 5,
+    "unrealized_pnl": 734.6395,
+    "liquidation_price": 17.889769147
   }
 ]
