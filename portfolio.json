@@ -1,5 +1,5 @@
 {
-  "cash": 1184.0944017112033,
+  "cash": 1223.1655962110233,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -2982,17 +2982,6 @@
       "margin": 27.60041270804494,
       "leverage": 3,
       "opened_at": "2026-11-25T07:16:56.720371+00:00"
-    },
-    "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:SOL:SHORT": {
-      "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
-      "coin": "SOL",
-      "side": "SHORT",
-      "size": 1.1451013630713633,
-      "entry_price": 68.693636,
-      "notional": 78.66117621792807,
-      "margin": 26.220392072642692,
-      "leverage": 3,
-      "opened_at": "2026-11-25T07:16:56.720391+00:00"
     },
     "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:HYPE:SHORT": {
       "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
@@ -148441,7 +148430,12 @@
       "ts": "2026-12-04T23:27:07.035671+00:00",
       "equity": 10484.605546687999,
       "cash": 1184.0944017112033
+    },
+    {
+      "ts": "2026-12-04T23:32:17.870025+00:00",
+      "equity": 10482.498647012782,
+      "cash": 1223.1655962110233
     }
   ],
-  "last_processed_signal_index": 2016
+  "last_processed_signal_index": 2018
 }
