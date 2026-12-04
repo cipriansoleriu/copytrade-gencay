@@ -1,56 +1,56 @@
 {
-  "account_value": 800725.96939,
+  "account_value": 797258.753,
   "positions": [
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 833.8531,
       "entry_price": 1553.4,
-      "position_value_usd": 1290220.90163,
+      "position_value_usd": 1296391.41457,
       "leverage": 25,
-      "unrealized_pnl": 5091.68042,
-      "liquidation_price": 2144.4107872297
+      "unrealized_pnl": -1078.83252,
+      "liquidation_price": 2141.4850665755
     },
     {
       "coin": "SUI",
       "side": "SHORT",
       "size": 874875.4,
       "entry_price": 0.63838,
-      "position_value_usd": 554251.063408,
+      "position_value_usd": 556866.940854,
       "leverage": 10,
-      "unrealized_pnl": 4259.61365,
-      "liquidation_price": 1.1863723148
+      "unrealized_pnl": 1643.736204,
+      "liquidation_price": 1.1798019473
     },
     {
       "coin": "NEAR",
       "side": "SHORT",
       "size": 145632.9,
       "entry_price": 2.85259,
-      "position_value_usd": 474501.11478,
+      "position_value_usd": 477209.88672,
       "leverage": 10,
-      "unrealized_pnl": -59068.95354,
-      "liquidation_price": 6.5794061978
+      "unrealized_pnl": -61777.72548,
+      "liquidation_price": 6.5405732253
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13140536.0,
       "entry_price": 0.1122,
-      "position_value_usd": 913806.013976,
+      "position_value_usd": 916972.883152,
       "leverage": 3,
-      "unrealized_pnl": -560566.525038,
-      "liquidation_price": 0.0231629161
+      "unrealized_pnl": -557399.655862,
+      "liquidation_price": 0.0242059232
     },
     {
       "coin": "HYPE",
       "side": "LONG",
       "size": 45009.97,
       "entry_price": 52.5944,
-      "position_value_usd": 2781760.177904,
+      "position_value_usd": 2786621.254664,
       "leverage": 10,
-      "unrealized_pnl": 414486.532209,
-      "liquidation_price": 49.9260481836
+      "unrealized_pnl": 419347.608969,
+      "liquidation_price": 50.2394374588
     }
   ],
-  "timestamp_ms": 1796364164690
+  "timestamp_ms": 1796364387975
 }
