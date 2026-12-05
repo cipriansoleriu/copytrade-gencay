@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-05
 
+### 07:37 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED LONG DOGE x3 — 0x94dac1fa...
+- Portfolio: $10,381.39 (+3.81%)
+
 ### 07:14 UTC — Daily refresh (Job A)
 - Leaderboard: 47230 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped
