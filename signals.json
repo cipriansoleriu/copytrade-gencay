@@ -26609,5 +26609,83 @@
     "leverage": 25,
     "unrealized_pnl": 2820.430113,
     "liquidation_price": 3691.657802471
+  },
+  {
+    "ts": "2026-12-05T11:17:22.614964+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "AAVE",
+    "side": "LONG",
+    "size": 0.02,
+    "entry_price": 76.5951,
+    "position_value_usd": 1.52128,
+    "leverage": 3,
+    "unrealized_pnl": -0.010622,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T11:17:22.614964+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "ZRO",
+    "side": "LONG",
+    "size": 43.0,
+    "entry_price": 0.63273,
+    "position_value_usd": 30.60052,
+    "leverage": 3,
+    "unrealized_pnl": 3.392848,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T11:17:22.614964+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "NEAR",
+    "side": "SHORT",
+    "size": 0.7,
+    "entry_price": 2.68019,
+    "position_value_usd": 1.92346,
+    "leverage": 3,
+    "unrealized_pnl": -0.047321,
+    "liquidation_price": 1297853.633322449
+  },
+  {
+    "ts": "2026-12-05T11:17:22.614964+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "HBAR",
+    "side": "LONG",
+    "size": 615.0,
+    "entry_price": 0.042257,
+    "position_value_usd": 27.06984,
+    "leverage": 3,
+    "unrealized_pnl": 1.081785,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T11:17:22.614964+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "FARTCOIN",
+    "side": "LONG",
+    "size": 457.9,
+    "entry_price": 0.05699,
+    "position_value_usd": 24.364859,
+    "leverage": 3,
+    "unrealized_pnl": -1.731777,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T11:17:22.614964+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "ICP",
+    "side": "SHORT",
+    "size": 0.2,
+    "entry_price": 1.96656,
+    "position_value_usd": 0.2963,
+    "leverage": 3,
+    "unrealized_pnl": 0.097012,
+    "liquidation_price": 4336003.303586363
   }
 ]
