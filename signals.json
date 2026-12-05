@@ -26336,5 +26336,44 @@
     "leverage": 3,
     "unrealized_pnl": 2.990347,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T00:11:48.086672+00:00",
+    "trader": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+    "type": "CLOSED",
+    "coin": "GMX",
+    "side": "SHORT",
+    "size": 0.05,
+    "entry_price": 7.6189,
+    "position_value_usd": 0.349485,
+    "leverage": 3,
+    "unrealized_pnl": 0.03146,
+    "liquidation_price": 299359819.04910856
+  },
+  {
+    "ts": "2026-12-05T00:11:48.086672+00:00",
+    "trader": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+    "type": "CLOSED",
+    "coin": "kBONK",
+    "side": "SHORT",
+    "size": 77.0,
+    "entry_price": 0.002812,
+    "position_value_usd": 0.129206,
+    "leverage": 10,
+    "unrealized_pnl": 0.087359,
+    "liquidation_price": 215988.3220671861
+  },
+  {
+    "ts": "2026-12-05T00:11:48.086672+00:00",
+    "trader": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+    "type": "CLOSED",
+    "coin": "MET",
+    "side": "SHORT",
+    "size": 1.0,
+    "entry_price": 0.23581,
+    "position_value_usd": 0.13107,
+    "leverage": 3,
+    "unrealized_pnl": 0.10474,
+    "liquidation_price": 14967990.734040854
   }
 ]
