@@ -26284,5 +26284,57 @@
     "leverage": 10,
     "unrealized_pnl": -145.922612,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T00:07:30.096974+00:00",
+    "trader": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+    "type": "CLOSED",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 16.23,
+    "entry_price": 914.4041,
+    "position_value_usd": 14792.8335,
+    "leverage": 10,
+    "unrealized_pnl": 47.945605,
+    "liquidation_price": 291230.4094281606
+  },
+  {
+    "ts": "2026-12-05T00:07:30.588337+00:00",
+    "trader": "0x77eeda199553e33b246e4b4666849b9ad0972902",
+    "type": "CLOSED",
+    "coin": "XRP",
+    "side": "LONG",
+    "size": 21.0,
+    "entry_price": 0.94213,
+    "position_value_usd": 15.36801,
+    "leverage": 20,
+    "unrealized_pnl": -4.41672,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T00:07:31.589715+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "LINK",
+    "side": "LONG",
+    "size": 295.6,
+    "entry_price": 7.4797,
+    "position_value_usd": 2224.21264,
+    "leverage": 3,
+    "unrealized_pnl": 13.21332,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-05T00:07:31.589715+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "ETHFI",
+    "side": "LONG",
+    "size": 215.5,
+    "entry_price": 0.34673,
+    "position_value_usd": 77.711455,
+    "leverage": 3,
+    "unrealized_pnl": 2.990347,
+    "liquidation_price": 0.0
   }
 ]
