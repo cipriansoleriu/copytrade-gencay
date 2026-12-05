@@ -4,6 +4,25 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-05
 
+### 07:14 UTC — Daily refresh (Job A)
+- Leaderboard: 47230 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+-   +0x45d26f28196d226497130c4bac709d808fed4029
+-   +0x08bf75d17046412ae08c95b6106993f714487872
+-   -0xbfc79c444c41a74516bf31237ebf586a231480b4
+-   -0xafd2fedf8615a073f1cd80884e91e1c4ef1ad797
+- #1 0x45d26f28... acc=$50,558,719 month=$57,680,926 edge=53276bps
+- #2 0xd4758770... acc=$11,280,942 month=$16,172,998 edge=26071bps
+- #3 0x218a65e2... acc=$13,530,848 month=$33,846,647 edge=34890bps
+- #4 0x08bf75d1... acc=$3,456,288 month=$8,064,359 edge=12747bps
+- #5 0x3dc90837... acc=$35,641,109 month=$22,374,165 edge=10791bps
+- Current positions across the shortlist:
+-   0x45d26f28... 48 positions: SHORT BTC x20, SHORT ETH x20, SHORT ATOM x5, SHORT SOL x20, SHORT AVAX x10, SHORT BNB x10, SHORT OP x5, SHORT ARB x10, SHORT DOGE x10, SHORT kPEPE x10, SHORT CRV x10, SHORT LINK x10, SHORT STX x5, SHORT XRP x20, SHORT AAVE x10, SHORT TRX x10, SHORT kSHIB x10, SHORT UNI x10, SHORT SEI x5, SHORT ZRO x5, SHORT NEAR x10, SHORT FIL x5, SHORT kBONK x10, SHORT ONDO x10, SHORT TAO x5, SHORT kFLOKI x5, SHORT ETHFI x5, SHORT ENA x10, SHORT POL x5, SHORT MOODENG x3, SHORT GRASS x3, SHORT HYPE x10, SHORT VIRTUAL x5, SHORT PENGU x5, SHORT FARTCOIN x7, SHORT SPX x5, SHORT VVV x3, SHORT INIT x3, SHORT SYRUP x3, SHORT PUMP x3, SHORT XPL x5, SHORT ASTER x3, SHORT APEX x3, SHORT 2Z x3, SHORT ZEC x5, SHORT MON x5, SHORT CHIP x3, SHORT CASHCAT x3
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+-   0x218a65e2... 2 positions: SHORT BTC x8, SHORT ETH x10
+-   0x08bf75d1... 1 positions: SHORT ETH x20
+-   0x3dc90837... 8 positions: SHORT BTC x20, SHORT ETH x20, SHORT SOL x20, SHORT AAVE x10, SHORT GRASS x3, SHORT HYPE x10, SHORT VVV x3, SHORT PUMP x10
+
 ### 05:22 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED LONG DOT x3 — 0x94dac1fa...
