@@ -1,5 +1,5 @@
 {
-  "cash": 1361.3645932935158,
+  "cash": 1366.951542023029,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3026,17 +3026,6 @@
       "margin": 17.395143817400925,
       "leverage": 3,
       "opened_at": "2026-11-27T05:56:45.347312+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:AVAX:LONG": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "AVAX",
-      "side": "LONG",
-      "size": 7.217696255462121,
-      "entry_price": 6.5252609999999995,
-      "notional": 47.09735188561301,
-      "margin": 15.699117295204337,
-      "leverage": 3,
-      "opened_at": "2026-11-28T07:17:15.131047+00:00"
     },
     "0x94dac1facdc4afd2614c3119447187b4143bc449:XPL:SHORT": {
       "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
@@ -149397,7 +149386,12 @@
       "ts": "2026-12-05T16:07:15.902101+00:00",
       "equity": 10430.356215509819,
       "cash": 1361.3645932935158
+    },
+    {
+      "ts": "2026-12-05T16:12:28.184197+00:00",
+      "equity": 10421.247144186935,
+      "cash": 1366.951542023029
     }
   ],
-  "last_processed_signal_index": 2058
+  "last_processed_signal_index": 2059
 }
