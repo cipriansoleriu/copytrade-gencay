@@ -26882,5 +26882,31 @@
     "leverage": 3,
     "unrealized_pnl": 33.64228,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-06T07:17:03.812676+00:00",
+    "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "type": "NEW",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 232.70483,
+    "entry_price": 64360.6,
+    "position_value_usd": 10171295.41447,
+    "leverage": 20,
+    "unrealized_pnl": 4805731.225928,
+    "liquidation_price": 62888.1361181846
+  },
+  {
+    "ts": "2026-12-06T07:17:03.812676+00:00",
+    "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "type": "NEW",
+    "coin": "ETH",
+    "side": "SHORT",
+    "size": 20.9182,
+    "entry_price": 2002.03,
+    "position_value_usd": 29097.425382,
+    "leverage": 20,
+    "unrealized_pnl": 12781.548668,
+    "liquidation_price": 213180.784588512
   }
 ]
