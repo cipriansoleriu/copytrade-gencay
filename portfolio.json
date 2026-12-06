@@ -1,5 +1,5 @@
 {
-  "cash": 1233.6737666757838,
+  "cash": 1259.421281605904,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3026,17 +3026,6 @@
       "margin": 17.395143817400925,
       "leverage": 3,
       "opened_at": "2026-11-27T05:56:45.347312+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:XPL:SHORT": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "XPL",
-      "side": "SHORT",
-      "size": 758.0138423778191,
-      "entry_price": 0.045673152,
-      "notional": 34.62088144102617,
-      "margin": 11.54029381367539,
-      "leverage": 3,
-      "opened_at": "2026-11-28T07:17:15.131082+00:00"
     },
     "0x94dac1facdc4afd2614c3119447187b4143bc449:MON:SHORT": {
       "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
@@ -150848,7 +150837,12 @@
       "ts": "2026-12-06T16:07:23.665395+00:00",
       "equity": 10355.585900770648,
       "cash": 1233.6737666757838
+    },
+    {
+      "ts": "2026-12-06T16:12:05.025719+00:00",
+      "equity": 10352.85046684503,
+      "cash": 1259.421281605904
     }
   ],
-  "last_processed_signal_index": 2072
+  "last_processed_signal_index": 2073
 }
