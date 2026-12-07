@@ -4,6 +4,31 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-07
 
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 47674 traders fetched, 5 shortlisted
+- Shortlist change: +5 new, -5 dropped
+-   +0x88560b720239179d7f3f9e49ca934a4861593d7f
+-   +0x4fd04553468610e5a88a2cffa38e057c954312da
+-   +0x23b4564f88b0173243fbc6282e62088dbeb53651
+-   +0x03ef8f736498047c3349bb2c18311d1bb4a79054
+-   +0x5bc43f38c2ddcd85857f218674cd384f172c3b0c
+-   -0x45d26f28196d226497130c4bac709d808fed4029
+-   -0xd47587702a91731dc1089b5db0932cf820151a91
+-   -0x218a65e21eddeece7a9df38c6bbdd89f692b7da2
+-   -0x08bf75d17046412ae08c95b6106993f714487872
+-   -0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9
+- #1 0x88560b72... acc=$32,232,391 month=$9,172,661 edge=17591bps
+- #2 0x4fd04553... acc=$10,154,650 month=$1,936,132 edge=3168bps
+- #3 0x23b4564f... acc=$2,247,601 month=$197,166 edge=232bps
+- #4 0x03ef8f73... acc=$12,078,160 month=$2,306,185 edge=2972bps
+- #5 0x5bc43f38... acc=$3,415,677 month=$1,893,396 edge=2138bps
+- Current positions across the shortlist:
+-   0x88560b72... no open positions
+-   0x4fd04553... 1 positions: SHORT HYPE x10
+-   0x23b4564f... 2 positions: SHORT PURR x3, SHORT HYPE x10
+-   0x03ef8f73... 2 positions: LONG BTC x40, SHORT HYPE x10
+-   0x5bc43f38... 18 positions: SHORT BTC x20, SHORT LDO x5, SHORT CFX x5, SHORT ZRO x5, LONG FET x5, SHORT STRK x5, SHORT TAO x5, SHORT ENA x10, SHORT HBAR x5, SHORT GRASS x3, SHORT VVV x3, SHORT PUMP x5, SHORT XPL x10, SHORT ZEC x5, SHORT MON x3, SHORT AERO x3, SHORT XMR x5, SHORT USELESS x3
+
 ### 02:32 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED SHORT HYPE x3 — 0x94dac1fa...
