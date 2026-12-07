@@ -27311,5 +27311,31 @@
     "leverage": 5,
     "unrealized_pnl": -652.15956,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-07T14:32:19.767164+00:00",
+    "trader": "0x482b0f4dad512fe086e121882a81e34c374acae4",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 9.61516,
+    "entry_price": 46503.4,
+    "position_value_usd": 446181.88464,
+    "leverage": 40,
+    "unrealized_pnl": 956.674776,
+    "liquidation_price": 113401.8292674546
+  },
+  {
+    "ts": "2026-12-07T14:32:21.536724+00:00",
+    "trader": "0x6f97d329b072e0f7b74575565d806a4351b8f824",
+    "type": "CLOSED",
+    "coin": "kBONK",
+    "side": "SHORT",
+    "size": 31155547.0,
+    "entry_price": 0.002479,
+    "position_value_usd": 59912.116881,
+    "leverage": 10,
+    "unrealized_pnl": 17340.085225,
+    "liquidation_price": 0.010324462
   }
 ]
