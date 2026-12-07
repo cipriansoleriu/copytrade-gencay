@@ -1,5 +1,5 @@
 {
-  "cash": 460.80843903822677,
+  "cash": 437.7680170863154,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3323,6 +3323,17 @@
       "margin": 24.032238663134304,
       "leverage": 3,
       "opened_at": "2026-12-07T07:17:27.823973+00:00"
+    },
+    "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c:kPEPE:LONG": {
+      "trader": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+      "coin": "kPEPE",
+      "side": "LONG",
+      "size": 18876.153687018246,
+      "entry_price": 0.00366183,
+      "notional": 69.12126585573402,
+      "margin": 23.04042195191134,
+      "leverage": 3,
+      "opened_at": "2026-12-07T18:37:24.249618+00:00"
     }
   },
   "equity_history": [
@@ -152615,7 +152626,12 @@
       "ts": "2026-12-07T18:32:03.991086+00:00",
       "equity": 10275.444959145176,
       "cash": 460.80843903822677
+    },
+    {
+      "ts": "2026-12-07T18:37:24.249717+00:00",
+      "equity": 10270.869710485664,
+      "cash": 437.7680170863154
     }
   ],
-  "last_processed_signal_index": 2105
+  "last_processed_signal_index": 2106
 }
