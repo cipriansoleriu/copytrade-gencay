@@ -1,5 +1,5 @@
 {
-  "cash": 544.9366461853838,
+  "cash": 545.2442071170641,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -2817,17 +2817,6 @@
       "margin": 0.2970127538616354,
       "leverage": 3,
       "opened_at": "2026-11-19T07:16:39.013113+00:00"
-    },
-    "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45:ENA:SHORT": {
-      "trader": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
-      "coin": "ENA",
-      "side": "SHORT",
-      "size": 7.214205902147469,
-      "entry_price": 0.1114692375,
-      "notional": 0.804162031080378,
-      "margin": 0.268054010360126,
-      "leverage": 3,
-      "opened_at": "2026-11-19T07:16:39.013119+00:00"
     },
     "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45:VVV:LONG": {
       "trader": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
@@ -154090,7 +154079,12 @@
       "ts": "2026-12-08T19:26:47.699632+00:00",
       "equity": 10230.495242835212,
       "cash": 544.9366461853838
+    },
+    {
+      "ts": "2026-12-08T19:32:19.150395+00:00",
+      "equity": 10229.99976440783,
+      "cash": 545.2442071170641
     }
   ],
-  "last_processed_signal_index": 2124
+  "last_processed_signal_index": 2125
 }
