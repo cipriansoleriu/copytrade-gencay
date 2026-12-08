@@ -1,5 +1,5 @@
 {
-  "cash": 455.37531109401704,
+  "cash": 410.97621826235036,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3323,6 +3323,28 @@
       "margin": 23.04042195191134,
       "leverage": 3,
       "opened_at": "2026-12-07T18:37:24.249618+00:00"
+    },
+    "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352:VVV:SHORT": {
+      "trader": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+      "coin": "VVV",
+      "side": "SHORT",
+      "size": 2.9320605327591958,
+      "entry_price": 23.296346,
+      "notional": 68.30629666410256,
+      "margin": 22.768765554700853,
+      "leverage": 3,
+      "opened_at": "2026-12-08T07:17:31.130668+00:00"
+    },
+    "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352:ZEC:SHORT": {
+      "trader": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 0.08525451370956143,
+      "entry_price": 761.1442375,
+      "notional": 64.89098183089743,
+      "margin": 21.63032727696581,
+      "leverage": 3,
+      "opened_at": "2026-12-08T07:17:31.130696+00:00"
     }
   },
   "equity_history": [
@@ -153355,7 +153377,12 @@
       "ts": "2026-12-08T07:12:12.986106+00:00",
       "equity": 10143.924130395662,
       "cash": 455.37531109401704
+    },
+    {
+      "ts": "2026-12-08T07:17:31.130792+00:00",
+      "equity": 10159.317565321995,
+      "cash": 410.97621826235036
     }
   ],
-  "last_processed_signal_index": 2108
+  "last_processed_signal_index": 2119
 }
