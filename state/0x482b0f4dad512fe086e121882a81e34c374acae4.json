@@ -1,44 +1,44 @@
 {
-  "account_value": 888576.185778,
+  "account_value": 888861.35517,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.22524,
       "entry_price": 46864.9,
-      "position_value_usd": 666082.63776,
+      "position_value_usd": 667732.7656,
       "leverage": 40,
-      "unrealized_pnl": 583.19694,
-      "liquidation_price": 92628.3547254956
+      "unrealized_pnl": -1066.9309,
+      "liquidation_price": 92741.2518032025
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 261.5452,
       "entry_price": 1448.62,
-      "position_value_usd": 373643.47272,
+      "position_value_usd": 373905.01792,
       "leverage": 25,
-      "unrealized_pnl": 5236.78436,
-      "liquidation_price": 3901.5451152514
+      "unrealized_pnl": 4975.23916,
+      "liquidation_price": 3902.3775906443
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 8696.34,
       "entry_price": 59.2011,
-      "position_value_usd": 513658.01844,
+      "position_value_usd": 514640.70486,
       "leverage": 20,
-      "unrealized_pnl": 1175.11901,
-      "liquidation_price": 133.0778103235
+      "unrealized_pnl": 192.43259,
+      "liquidation_price": 133.1857965447
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13147948.0,
       "entry_price": 0.112168,
-      "position_value_usd": 749301.55652,
+      "position_value_usd": 750129.877244,
       "leverage": 3,
-      "unrealized_pnl": -725478.642494,
+      "unrealized_pnl": -724650.32177,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 45104.35,
       "entry_price": 52.599,
-      "position_value_usd": 2616246.248705,
+      "position_value_usd": 2618623.24795,
       "leverage": 10,
-      "unrealized_pnl": 243801.50419,
-      "liquidation_price": 42.6078934741
+      "unrealized_pnl": 246178.503435,
+      "liquidation_price": 42.6616364722
     }
   ],
-  "timestamp_ms": 1796695037265
+  "timestamp_ms": 1796695327712
 }
