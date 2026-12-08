@@ -1,44 +1,44 @@
 {
-  "account_value": 859005.350697,
+  "account_value": 857232.207685,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.22524,
       "entry_price": 46864.9,
-      "position_value_usd": 665271.79908,
+      "position_value_usd": 667106.85504,
       "leverage": 40,
-      "unrealized_pnl": 1394.03562,
-      "liquidation_price": 91178.1384097978
+      "unrealized_pnl": -441.02034,
+      "liquidation_price": 91253.094821998
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 261.5452,
       "entry_price": 1448.62,
-      "position_value_usd": 374009.636,
+      "position_value_usd": 374323.49024,
       "leverage": 25,
-      "unrealized_pnl": 4870.62108,
-      "liquidation_price": 3827.7263395937
+      "unrealized_pnl": 4556.76684,
+      "liquidation_price": 3826.0085640354
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 8696.34,
       "entry_price": 59.2011,
-      "position_value_usd": 511301.3103,
+      "position_value_usd": 512170.9443,
       "leverage": 20,
-      "unrealized_pnl": 3531.82715,
-      "liquidation_price": 130.5556169093
+      "unrealized_pnl": 2662.19315,
+      "liquidation_price": 130.5682919422
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13147948.0,
       "entry_price": 0.112168,
-      "position_value_usd": 742832.766104,
+      "position_value_usd": 743897.749892,
       "leverage": 3,
-      "unrealized_pnl": -731947.43291,
+      "unrealized_pnl": -730882.449122,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 45104.35,
       "entry_price": 52.599,
-      "position_value_usd": 2590342.8205,
+      "position_value_usd": 2590523.2379,
       "leverage": 10,
-      "unrealized_pnl": 217898.075985,
-      "liquidation_price": 42.5019010161
+      "unrealized_pnl": 218078.493385,
+      "liquidation_price": 42.52406691
     }
   ],
-  "timestamp_ms": 1796691750045
+  "timestamp_ms": 1796692004494
 }
