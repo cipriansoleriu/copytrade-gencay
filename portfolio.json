@@ -1,5 +1,5 @@
 {
-  "cash": 410.97621826235036,
+  "cash": 482.411350572086,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3169,17 +3169,6 @@
       "margin": 46.81525136143807,
       "leverage": 3,
       "opened_at": "2026-12-07T07:17:27.823898+00:00"
-    },
-    "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c:STRK:SHORT": {
-      "trader": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
-      "coin": "STRK",
-      "side": "SHORT",
-      "size": 2013.4270209025858,
-      "entry_price": 0.06626685,
-      "notional": 133.42346638009852,
-      "margin": 44.47448879336617,
-      "leverage": 3,
-      "opened_at": "2026-12-07T07:17:27.823910+00:00"
     },
     "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c:TAO:SHORT": {
       "trader": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
@@ -153712,7 +153701,12 @@
       "ts": "2026-12-08T12:47:41.518638+00:00",
       "equity": 10182.8962935328,
       "cash": 410.97621826235036
+    },
+    {
+      "ts": "2026-12-08T12:52:22.092933+00:00",
+      "equity": 10177.13863835243,
+      "cash": 482.411350572086
     }
   ],
-  "last_processed_signal_index": 2119
+  "last_processed_signal_index": 2120
 }
