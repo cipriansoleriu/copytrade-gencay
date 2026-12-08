@@ -1,44 +1,44 @@
 {
-  "account_value": 882939.930909,
+  "account_value": 866156.893972,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.22524,
       "entry_price": 46864.9,
-      "position_value_usd": 666125.31348,
+      "position_value_usd": 666993.05312,
       "leverage": 40,
-      "unrealized_pnl": 540.52122,
-      "liquidation_price": 93904.346535289
+      "unrealized_pnl": -327.21842,
+      "liquidation_price": 92574.8823947808
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 261.5452,
       "entry_price": 1448.62,
-      "position_value_usd": 371446.49304,
+      "position_value_usd": 371864.96536,
       "leverage": 25,
-      "unrealized_pnl": 7433.76404,
-      "liquidation_price": 3961.8730538212
+      "unrealized_pnl": 7015.29172,
+      "liquidation_price": 3888.4028661765
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 8696.34,
       "entry_price": 59.2011,
-      "position_value_usd": 514423.29636,
+      "position_value_usd": 513840.64158,
       "leverage": 20,
-      "unrealized_pnl": 409.84109,
-      "liquidation_price": 135.2227420047
+      "unrealized_pnl": 992.49587,
+      "liquidation_price": 132.9089956232
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13223487.0,
       "entry_price": 0.111836,
-      "position_value_usd": 746717.087403,
+      "position_value_usd": 741282.234246,
       "leverage": 3,
-      "unrealized_pnl": -732146.073637,
+      "unrealized_pnl": -737580.926794,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 45104.35,
       "entry_price": 52.599,
-      "position_value_usd": 2647219.40585,
+      "position_value_usd": 2636574.77925,
       "leverage": 10,
-      "unrealized_pnl": 274774.661335,
-      "liquidation_price": 42.8666974907
+      "unrealized_pnl": 264130.034735,
+      "liquidation_price": 43.0980799328
     }
   ],
-  "timestamp_ms": 1796742395531
+  "timestamp_ms": 1796742728789
 }
