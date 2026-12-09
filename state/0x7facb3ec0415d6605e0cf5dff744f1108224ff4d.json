@@ -1,26 +1,26 @@
 {
-  "account_value": 163107.780511,
+  "account_value": 159414.53,
   "positions": [
     {
       "coin": "PENDLE",
       "side": "SHORT",
       "size": 10000.0,
       "entry_price": 0.99031,
-      "position_value_usd": 9892.7,
+      "position_value_usd": 9954.1,
       "leverage": 5,
-      "unrealized_pnl": 10.4,
-      "liquidation_price": 54.7395473439
+      "unrealized_pnl": -51.0,
+      "liquidation_price": 54.6570331205
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 24300.0,
       "entry_price": 73.3487,
-      "position_value_usd": 1549829.7,
+      "position_value_usd": 1557873.0,
       "leverage": 10,
-      "unrealized_pnl": 232543.973198,
-      "liquidation_price": 86.9517631112
+      "unrealized_pnl": 224500.673198,
+      "liquidation_price": 87.2445425955
     }
   ],
-  "timestamp_ms": 1796828533983
+  "timestamp_ms": 1796828860610
 }
