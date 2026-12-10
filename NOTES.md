@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-10
 
+### 07:14 UTC — Daily refresh (Job A)
+- Leaderboard: 47866 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x88560b720239179d7f3f9e49ca934a4861593d7f
+-   +0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   +0x4fd04553468610e5a88a2cffa38e057c954312da
+-   +0x541e077ac38c56d7bf590924d249c60b0c80071d
+-   -0x45d26f28196d226497130c4bac709d808fed4029
+-   -0xd47587702a91731dc1089b5db0932cf820151a91
+-   -0x08bf75d17046412ae08c95b6106993f714487872
+-   -0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0
+- #1 0x88560b72... acc=$32,235,484 month=$6,959,556 edge=13347bps
+- #2 0x9a80d88c... acc=$22,849,830 month=$1,831,085 edge=1628bps
+- #3 0xd7b19f8a... acc=$9,308,647 month=$2,725,301 edge=4362bps
+- #4 0x4fd04553... acc=$10,158,676 month=$1,448,757 edge=2341bps
+- #5 0x541e077a... acc=$214,886 month=$783,796 edge=1503bps
+- Current positions across the shortlist:
+-   0x88560b72... no open positions
+-   0x9a80d88c... no open positions
+-   0xd7b19f8a... no open positions
+-   0x4fd04553... 1 positions: SHORT HYPE x10
+-   0x541e077a... 1 positions: SHORT PURR x3
+
 ### 06:02 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED SHORT BTC x40 — 0x03ef8f73...
