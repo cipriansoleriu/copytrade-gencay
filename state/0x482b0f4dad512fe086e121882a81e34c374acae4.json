@@ -1,44 +1,44 @@
 {
-  "account_value": 854688.419504,
+  "account_value": 850624.517271,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.22524,
       "entry_price": 46864.9,
-      "position_value_usd": 665783.90772,
+      "position_value_usd": 667647.41416,
       "leverage": 40,
-      "unrealized_pnl": 881.92698,
-      "liquidation_price": 99572.0686471006
+      "unrealized_pnl": -981.57946,
+      "liquidation_price": 99392.8329899166
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 261.5452,
       "entry_price": 1448.62,
-      "position_value_usd": 377224.026508,
+      "position_value_usd": 377802.0414,
       "leverage": 25,
-      "unrealized_pnl": 1656.230572,
-      "liquidation_price": 4291.2551547196
+      "unrealized_pnl": 1078.21568,
+      "liquidation_price": 4276.7157483003
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 35430.97,
       "entry_price": 58.4345,
-      "position_value_usd": 2050638.25069,
+      "position_value_usd": 2052268.07531,
       "leverage": 20,
-      "unrealized_pnl": 19754.17097,
-      "liquidation_price": 78.804972485
+      "unrealized_pnl": 18124.34635,
+      "liquidation_price": 78.7279344351
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13223487.0,
       "entry_price": 0.111836,
-      "position_value_usd": 757586.793717,
+      "position_value_usd": 759398.411436,
       "leverage": 3,
-      "unrealized_pnl": -721276.367323,
+      "unrealized_pnl": -719464.749604,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 45104.35,
       "entry_price": 52.599,
-      "position_value_usd": 2714109.1569,
+      "position_value_usd": 2712304.9829,
       "leverage": 10,
-      "unrealized_pnl": 341664.412385,
-      "liquidation_price": 42.4365154801
+      "unrealized_pnl": 339860.238385,
+      "liquidation_price": 42.5007962702
     }
   ],
-  "timestamp_ms": 1796943732263
+  "timestamp_ms": 1796944004707
 }
