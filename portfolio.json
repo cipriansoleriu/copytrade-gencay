@@ -1,5 +1,5 @@
 {
-  "cash": 540.1213378767268,
+  "cash": 540.7180927940426,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -2267,17 +2267,6 @@
       "margin": 0.2923541570459747,
       "leverage": 3,
       "opened_at": "2026-10-18T06:16:13.638553+00:00"
-    },
-    "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0:AAVE:SHORT": {
-      "trader": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
-      "coin": "AAVE",
-      "side": "SHORT",
-      "size": 0.005214795065540385,
-      "entry_price": 151.78906750000002,
-      "notional": 0.7915488802019766,
-      "margin": 0.2638496267339922,
-      "leverage": 3,
-      "opened_at": "2026-10-18T06:16:13.638563+00:00"
     },
     "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0:GRASS:SHORT": {
       "trader": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
@@ -157517,7 +157506,12 @@
       "ts": "2026-12-11T05:12:55.655913+00:00",
       "equity": 10210.634946772989,
       "cash": 540.1213378767268
+    },
+    {
+      "ts": "2026-12-11T05:17:18.421759+00:00",
+      "equity": 10204.137464025625,
+      "cash": 540.7180927940426
     }
   ],
-  "last_processed_signal_index": 2138
+  "last_processed_signal_index": 2139
 }
