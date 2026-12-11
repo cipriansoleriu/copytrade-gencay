@@ -1,44 +1,44 @@
 {
-  "account_value": 820203.11247,
+  "account_value": 819950.848695,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.22524,
       "entry_price": 46864.9,
-      "position_value_usd": 666623.19688,
+      "position_value_usd": 668614.73048,
       "leverage": 40,
-      "unrealized_pnl": 42.63782,
-      "liquidation_price": 96585.7742216573
+      "unrealized_pnl": -1948.89578,
+      "liquidation_price": 96693.5728130743
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 261.5452,
       "entry_price": 1448.62,
-      "position_value_usd": 382379.0824,
+      "position_value_usd": 383372.95416,
       "leverage": 25,
-      "unrealized_pnl": -3498.82532,
-      "liquidation_price": 4146.551835962
+      "unrealized_pnl": -4492.69708,
+      "liquidation_price": 4148.613304406
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 35430.97,
       "entry_price": 58.4345,
-      "position_value_usd": 2030690.61458,
+      "position_value_usd": 2034233.71158,
       "leverage": 20,
-      "unrealized_pnl": 39701.80708,
-      "liquidation_price": 77.0342225743
+      "unrealized_pnl": 36158.71008,
+      "liquidation_price": 77.1214516422
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13223487.0,
       "entry_price": 0.111836,
-      "position_value_usd": 760892.665467,
+      "position_value_usd": 762347.249037,
       "leverage": 3,
-      "unrealized_pnl": -717970.495573,
+      "unrealized_pnl": -716515.912003,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 45104.35,
       "entry_price": 52.599,
-      "position_value_usd": 2662875.125735,
+      "position_value_usd": 2667696.78075,
       "leverage": 10,
-      "unrealized_pnl": 290430.38122,
-      "liquidation_price": 42.3242428459
+      "unrealized_pnl": 295252.036235,
+      "liquidation_price": 42.441966838
     }
   ],
-  "timestamp_ms": 1796987510075
+  "timestamp_ms": 1796987851932
 }
