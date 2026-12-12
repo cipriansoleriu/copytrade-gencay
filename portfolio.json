@@ -1,5 +1,5 @@
 {
-  "cash": 572.1862481099547,
+  "cash": 420.609470912772,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3268,6 +3268,72 @@
       "margin": 21.63032727696581,
       "leverage": 3,
       "opened_at": "2026-12-08T07:17:31.130696+00:00"
+    },
+    "0x015354106478dda69c4aae3c0cf801290b738052:BTC:LONG": {
+      "trader": "0x015354106478dda69c4aae3c0cf801290b738052",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.001200853128034886,
+      "entry_price": 47648.312249999995,
+      "notional": 57.21862481099547,
+      "margin": 28.609312405497736,
+      "leverage": 2,
+      "opened_at": "2026-12-12T07:17:28.327755+00:00"
+    },
+    "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af:BTC:LONG": {
+      "trader": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.0017112157074497128,
+      "entry_price": 47648.312249999995,
+      "notional": 81.53654035566856,
+      "margin": 27.178846785222856,
+      "leverage": 3,
+      "opened_at": "2026-12-12T07:17:28.327784+00:00"
+    },
+    "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af:AVAX:SHORT": {
+      "trader": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "coin": "AVAX",
+      "side": "SHORT",
+      "size": 13.194147227330253,
+      "entry_price": 5.870763150000001,
+      "notional": 77.45971333788513,
+      "margin": 25.81990444596171,
+      "leverage": 3,
+      "opened_at": "2026-12-12T07:17:28.327790+00:00"
+    },
+    "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af:WLD:SHORT": {
+      "trader": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "coin": "WLD",
+      "side": "SHORT",
+      "size": 363.66282756587424,
+      "entry_price": 0.202348775,
+      "notional": 73.58672767099088,
+      "margin": 24.52890922366363,
+      "leverage": 3,
+      "opened_at": "2026-12-12T07:17:28.327795+00:00"
+    },
+    "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af:HYPE:SHORT": {
+      "trader": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 0.7707975509068541,
+      "entry_price": 60.46325325,
+      "notional": 46.604927524960885,
+      "margin": 23.302463762480443,
+      "leverage": 2,
+      "opened_at": "2026-12-12T07:17:28.327800+00:00"
+    },
+    "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af:LIT:SHORT": {
+      "trader": "0x33b7e8a405bfc66107726ed68019d4d10dcbf0af",
+      "coin": "LIT",
+      "side": "SHORT",
+      "size": 23.11701782877288,
+      "entry_price": 1.9152419,
+      "notional": 44.274681148712844,
+      "margin": 22.137340574356422,
+      "leverage": 2,
+      "opened_at": "2026-12-12T07:17:28.327804+00:00"
     }
   },
   "equity_history": [
@@ -159050,7 +159116,12 @@
       "ts": "2026-12-12T07:12:22.966755+00:00",
       "equity": 10088.015524151648,
       "cash": 572.1862481099547
+    },
+    {
+      "ts": "2026-12-12T07:17:28.327886+00:00",
+      "equity": 10089.196663143606,
+      "cash": 420.609470912772
     }
   ],
-  "last_processed_signal_index": 2142
+  "last_processed_signal_index": 2148
 }
