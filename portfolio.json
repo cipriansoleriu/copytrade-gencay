@@ -1,5 +1,5 @@
 {
-  "cash": 422.4102339565159,
+  "cash": 280.2355795923456,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3323,6 +3323,94 @@
       "margin": 22.137340574356422,
       "leverage": 2,
       "opened_at": "2026-12-12T07:17:28.327804+00:00"
+    },
+    "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca:BTC:LONG": {
+      "trader": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.0013065382783367173,
+      "entry_price": 48495.73575,
+      "notional": 63.36153509347739,
+      "margin": 21.120511697825798,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340395+00:00"
+    },
+    "0x4fe260d11bf48ba3a94459771259c910a398ac59:BTC:LONG": {
+      "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.0012412113644198815,
+      "entry_price": 48495.73575,
+      "notional": 60.193458338803524,
+      "margin": 20.064486112934507,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340417+00:00"
+    },
+    "0x4fe260d11bf48ba3a94459771259c910a398ac59:VVV:SHORT": {
+      "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+      "coin": "VVV",
+      "side": "SHORT",
+      "size": 2.4249217630988276,
+      "entry_price": 23.58170325,
+      "notional": 57.18378542186335,
+      "margin": 19.06126180728778,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340423+00:00"
+    },
+    "0x4fe260d11bf48ba3a94459771259c910a398ac59:ZEC:SHORT": {
+      "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 0.07460164164487286,
+      "entry_price": 728.1957199999999,
+      "notional": 54.32459615077018,
+      "margin": 18.108198716923393,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340428+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZRO:SHORT": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "ZRO",
+      "side": "SHORT",
+      "size": 78.23953850283982,
+      "entry_price": 0.659620025,
+      "notional": 51.60836634323167,
+      "margin": 17.202788781077224,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340432+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "PAXG",
+      "side": "SHORT",
+      "size": 0.01323435477699731,
+      "entry_price": 3704.596775,
+      "notional": 49.02794802607008,
+      "margin": 16.34264934202336,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340436+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZEC:LONG": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 0.06389765288757646,
+      "entry_price": 728.92428,
+      "notional": 46.57655062476658,
+      "margin": 15.525516874922195,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340441+00:00"
+    },
+    "0x99b7c4dd1998468350aab8266e782574c16c9094:ZEC:SHORT": {
+      "trader": "0x99b7c4dd1998468350aab8266e782574c16c9094",
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 0.06076350338000923,
+      "entry_price": 728.1957199999999,
+      "notional": 44.24772309352825,
+      "margin": 14.749241031176084,
+      "leverage": 3,
+      "opened_at": "2026-12-13T07:17:28.340450+00:00"
     }
   },
   "equity_history": [
@@ -160540,7 +160628,12 @@
       "ts": "2026-12-13T07:12:47.631365+00:00",
       "equity": 10120.643384240439,
       "cash": 422.4102339565159
+    },
+    {
+      "ts": "2026-12-13T07:17:28.340531+00:00",
+      "equity": 10106.919119695393,
+      "cash": 280.2355795923456
     }
   ],
-  "last_processed_signal_index": 2151
+  "last_processed_signal_index": 2159
 }
