@@ -28988,5 +28988,31 @@
     "leverage": 10,
     "unrealized_pnl": -82027.688647,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-14T09:32:54.666571+00:00",
+    "trader": "0xcd0673721a489b1cea0e2580fa304bcb6cca3186",
+    "type": "CLOSED",
+    "coin": "CASHCAT",
+    "side": "SHORT",
+    "size": 667.0,
+    "entry_price": 0.15901,
+    "position_value_usd": 33.956303,
+    "leverage": 3,
+    "unrealized_pnl": 72.103675,
+    "liquidation_price": 466.4390852088
+  },
+  {
+    "ts": "2026-12-14T09:32:54.666571+00:00",
+    "trader": "0xcd0673721a489b1cea0e2580fa304bcb6cca3186",
+    "type": "CLOSED",
+    "coin": "USELESS",
+    "side": "SHORT",
+    "size": 2950.0,
+    "entry_price": 0.28569,
+    "position_value_usd": 231.87,
+    "leverage": 3,
+    "unrealized_pnl": 610.917612,
+    "liquidation_price": 105.5297571295
   }
 ]
