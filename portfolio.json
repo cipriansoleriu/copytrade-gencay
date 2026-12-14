@@ -1,5 +1,5 @@
 {
-  "cash": 44.39469789531627,
+  "cash": 85.49155001385732,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3357,17 +3357,6 @@
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671050+00:00"
     },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:DYDX:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "DYDX",
-      "side": "SHORT",
-      "size": 1314.133582230971,
-      "entry_price": 0.05655171,
-      "notional": 74.31650124358701,
-      "margin": 24.772167081195672,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671067+00:00"
-    },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:SOL:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
       "coin": "SOL",
@@ -3532,17 +3521,6 @@
       "margin": 11.476727760770089,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671171+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:COMP:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "COMP",
-      "side": "SHORT",
-      "size": 2.9023135680469174,
-      "entry_price": 11.26986225,
-      "notional": 32.70867411819476,
-      "margin": 10.902891372731586,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671181+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:kSHIB:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -163615,7 +163593,12 @@
       "ts": "2026-12-14T22:32:07.300562+00:00",
       "equity": 10277.742373543708,
       "cash": 44.39469789531627
+    },
+    {
+      "ts": "2026-12-14T22:37:39.176572+00:00",
+      "equity": 10297.40964125223,
+      "cash": 85.49155001385732
     }
   ],
-  "last_processed_signal_index": 2234
+  "last_processed_signal_index": 2238
 }
