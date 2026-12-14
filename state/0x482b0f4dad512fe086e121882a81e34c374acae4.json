@@ -1,44 +1,44 @@
 {
-  "account_value": 857715.268925,
+  "account_value": 875476.371949,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.22524,
       "entry_price": 46864.9,
-      "position_value_usd": 664489.41088,
+      "position_value_usd": 667192.20648,
       "leverage": 40,
-      "unrealized_pnl": 2176.42382,
-      "liquidation_price": 102003.4287787755
+      "unrealized_pnl": -526.37178,
+      "liquidation_price": 102865.8082384672
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 481.0111,
       "entry_price": 1456.2,
-      "position_value_usd": 699726.84717,
+      "position_value_usd": 703767.34041,
       "leverage": 25,
-      "unrealized_pnl": 721.896622,
-      "liquidation_price": 3077.844470533
+      "unrealized_pnl": -3318.596618,
+      "liquidation_price": 3105.9829548917
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 35430.97,
       "entry_price": 58.4345,
-      "position_value_usd": 2041497.06043,
+      "position_value_usd": 2054287.6406,
       "leverage": 20,
-      "unrealized_pnl": 28895.36123,
-      "liquidation_price": 79.5473290345
+      "unrealized_pnl": 16104.78106,
+      "liquidation_price": 80.1749916683
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 13223487.0,
       "entry_price": 0.111836,
-      "position_value_usd": 729420.766407,
+      "position_value_usd": 736574.672874,
       "leverage": 3,
-      "unrealized_pnl": -749442.394633,
+      "unrealized_pnl": -742288.488166,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 45104.35,
       "entry_price": 52.599,
-      "position_value_usd": 2818209.9967,
+      "position_value_usd": 2848294.59815,
       "leverage": 10,
-      "unrealized_pnl": 445765.252185,
-      "liquidation_price": 43.8966641738
+      "unrealized_pnl": 475849.853635,
+      "liquidation_price": 44.3376544949
     }
   ],
-  "timestamp_ms": 1797260208609
+  "timestamp_ms": 1797260557176
 }
