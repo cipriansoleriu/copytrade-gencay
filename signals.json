@@ -29235,5 +29235,31 @@
     "leverage": 40,
     "unrealized_pnl": 2924.160032,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-15T12:36:51.104640+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "ETH",
+    "side": "LONG",
+    "size": 145.5038,
+    "entry_price": 1636.13,
+    "position_value_usd": 202817.74682,
+    "leverage": 20,
+    "unrealized_pnl": -35246.39815,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-15T12:36:52.480674+00:00",
+    "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
+    "type": "CLOSED",
+    "coin": "ADA",
+    "side": "LONG",
+    "size": 90826.0,
+    "entry_price": 0.17377,
+    "position_value_usd": 11077.320612,
+    "leverage": 10,
+    "unrealized_pnl": -4705.513408,
+    "liquidation_price": 0.0
   }
 ]

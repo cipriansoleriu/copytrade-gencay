@@ -1,5 +1,5 @@
 {
-  "cash": 210.24033328203322,
+  "cash": 217.32494049111335,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3565,17 +3565,6 @@
       "margin": 8.014627032460265,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671205+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:ADA:LONG": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "ADA",
-      "side": "LONG",
-      "size": 182.2703437512153,
-      "entry_price": 0.1253176275,
-      "notional": 22.841687042511754,
-      "margin": 7.613895680837252,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671209+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:PENDLE:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -164406,7 +164395,12 @@
       "ts": "2026-12-15T12:32:31.769378+00:00",
       "equity": 10374.841305590982,
       "cash": 210.24033328203322
+    },
+    {
+      "ts": "2026-12-15T12:36:55.417813+00:00",
+      "equity": 10361.016141974256,
+      "cash": 217.32494049111335
     }
   ],
-  "last_processed_signal_index": 2248
+  "last_processed_signal_index": 2250
 }
