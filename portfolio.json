@@ -1,5 +1,5 @@
 {
-  "cash": 85.49155001385732,
+  "cash": 96.12202622056324,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3565,17 +3565,6 @@
       "margin": 8.880473166160957,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671198+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:KAS:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "KAS",
-      "side": "SHORT",
-      "size": 1051.7968651432145,
-      "entry_price": 0.0240629625,
-      "notional": 25.30934852355873,
-      "margin": 8.43644950785291,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671202+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:TIA:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -163883,7 +163872,12 @@
       "ts": "2026-12-15T03:23:00.356347+00:00",
       "equity": 10360.097369011373,
       "cash": 85.49155001385732
+    },
+    {
+      "ts": "2026-12-15T03:27:15.969223+00:00",
+      "equity": 10361.797830223446,
+      "cash": 96.12202622056324
     }
   ],
-  "last_processed_signal_index": 2240
+  "last_processed_signal_index": 2242
 }
