@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-16
 
+### 12:42 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED SHORT PNUT x3 — 0xa20fb0c9...
+- Portfolio: $10,353.65 (+3.54%)
+
 ### 07:14 UTC — Daily refresh (Job A)
 - Leaderboard: 47991 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
