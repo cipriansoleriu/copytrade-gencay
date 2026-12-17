@@ -29703,5 +29703,31 @@
     "leverage": 10,
     "unrealized_pnl": 5434.888431,
     "liquidation_price": 14707.8213720391
+  },
+  {
+    "ts": "2026-12-17T10:03:09.473920+00:00",
+    "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "type": "CLOSED",
+    "coin": "PNUT",
+    "side": "SHORT",
+    "size": 0.3,
+    "entry_price": 0.01898,
+    "position_value_usd": 0.003342,
+    "leverage": 3,
+    "unrealized_pnl": 0.002352,
+    "liquidation_price": 12205753.693754284
+  },
+  {
+    "ts": "2026-12-17T10:03:10.050946+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "AAVE",
+    "side": "SHORT",
+    "size": 506.82,
+    "entry_price": 102.3315,
+    "position_value_usd": 46984.7481,
+    "leverage": 10,
+    "unrealized_pnl": 4878.944139,
+    "liquidation_price": 1155.4333686027
   }
 ]

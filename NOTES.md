@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-17
 
+### 10:03 UTC — Position poll (Job B)
+- 2 signals (0 applied to the paper book)
+- CLOSED SHORT PNUT x3 — 0x8e096995...
+- CLOSED SHORT AAVE x10 — 0xa20fb0c9...
+- Portfolio: $10,174.53 (+1.75%)
+
 ### 08:17 UTC — Position poll (Job B)
 - 1 signals (1 applied to the paper book)
 - CLOSED SHORT ZEC x10 — 0x1bf629cd...
