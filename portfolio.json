@@ -1,5 +1,5 @@
 {
-  "cash": 263.4983421117818,
+  "cash": 279.41393055097495,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3290,17 +3290,6 @@
       "margin": 15.612643680522973,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671137+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:CRV:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "CRV",
-      "side": "SHORT",
-      "size": 349.08095064932667,
-      "entry_price": 0.127466235,
-      "notional": 44.49603448949048,
-      "margin": 14.832011496496825,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671145+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:LDO:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -166591,7 +166580,12 @@
       "ts": "2026-12-17T03:42:32.833716+00:00",
       "equity": 10235.50558571599,
       "cash": 263.4983421117818
+    },
+    {
+      "ts": "2026-12-17T03:47:26.852758+00:00",
+      "equity": 10241.869232128907,
+      "cash": 279.41393055097495
     }
   ],
-  "last_processed_signal_index": 2279
+  "last_processed_signal_index": 2280
 }

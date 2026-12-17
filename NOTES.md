@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-17
+
+### 03:47 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- CLOSED SHORT CRV x10 — 0xc2ba3e05...
+- Portfolio: $10,241.87 (+2.42%)
+
 ## 2026-12-16
 
 ### 22:17 UTC — Position poll (Job B)
