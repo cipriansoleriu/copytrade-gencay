@@ -1,5 +1,5 @@
 {
-  "cash": 320.34672540266985,
+  "cash": 342.46366743073435,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3191,17 +3191,6 @@
       "margin": 22.356880790779098,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671078+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:BNB:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "BNB",
-      "side": "SHORT",
-      "size": 0.14249563508486943,
-      "entry_price": 447.1513125,
-      "notional": 63.71711025372042,
-      "margin": 21.23903675124014,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671083+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:LTC:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -167260,7 +167249,12 @@
       "ts": "2026-12-17T15:03:23.083415+00:00",
       "equity": 10098.239241849846,
       "cash": 320.34672540266985
+    },
+    {
+      "ts": "2026-12-17T15:07:53.415814+00:00",
+      "equity": 10117.803222491286,
+      "cash": 342.46366743073435
     }
   ],
-  "last_processed_signal_index": 2288
+  "last_processed_signal_index": 2289
 }
