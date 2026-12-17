@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-17
 
+### 07:17 UTC — Position poll (Job B)
+- 2 signals (2 applied to the paper book)
+- NEW LONG BTC x20 — 0xe71cbf47...
+- NEW LONG ZEC x10 — 0xe71cbf47...
+- Portfolio: $10,176.96 (+1.77%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 48193 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
