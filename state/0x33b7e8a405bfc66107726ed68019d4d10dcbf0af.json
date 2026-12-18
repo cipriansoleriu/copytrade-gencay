@@ -1,14 +1,14 @@
 {
-  "account_value": 2345359.630869,
+  "account_value": 2339500.484758,
   "positions": [
     {
       "coin": "BTC",
       "side": "LONG",
       "size": 1.0,
       "entry_price": 77490.0,
-      "position_value_usd": 45827.0,
+      "position_value_usd": 45849.0,
       "leverage": 20,
-      "unrealized_pnl": -31663.0,
+      "unrealized_pnl": -31641.0,
       "liquidation_price": 0.0
     },
     {
@@ -16,41 +16,41 @@
       "side": "SHORT",
       "size": 63517.53,
       "entry_price": 8.5081,
-      "position_value_usd": 382807.449804,
+      "position_value_usd": 382661.359485,
       "leverage": 10,
-      "unrealized_pnl": 157610.945976,
-      "liquidation_price": 327.6174527342
+      "unrealized_pnl": 157757.036295,
+      "liquidation_price": 327.5979854503
     },
     {
       "coin": "WLD",
       "side": "SHORT",
       "size": 2365270.5,
       "entry_price": 0.20198,
-      "position_value_usd": 544367.005575,
+      "position_value_usd": 545455.030005,
       "leverage": 10,
-      "unrealized_pnl": -66629.636702,
-      "liquidation_price": 8.8631162153
+      "unrealized_pnl": -67717.661132,
+      "liquidation_price": 8.8630914845
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 20040.0,
       "entry_price": 77.4208,
-      "position_value_usd": 1311197.16,
+      "position_value_usd": 1312499.76,
       "leverage": 2,
-      "unrealized_pnl": 240315.85267,
-      "liquidation_price": 1082.6168443353
+      "unrealized_pnl": 239013.25267,
+      "liquidation_price": 1082.6241460805
     },
     {
       "coin": "LIT",
       "side": "SHORT",
       "size": 1212204.0,
       "entry_price": 3.158261,
-      "position_value_usd": 3000568.5612,
+      "position_value_usd": 3004205.1732,
       "leverage": 2,
-      "unrealized_pnl": 827888.98702,
-      "liquidation_price": 18.5905358533
+      "unrealized_pnl": 824252.37502,
+      "liquidation_price": 18.5926308374
     }
   ],
-  "timestamp_ms": 1797620597109
+  "timestamp_ms": 1797620885059
 }
