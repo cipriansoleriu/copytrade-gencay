@@ -4,6 +4,27 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-18
 
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 48159 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0x218a65e21eddeece7a9df38c6bbdd89f692b7da2
+-   +0xd47587702a91731dc1089b5db0932cf820151a91
+-   +0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0
+-   -0xfb1898bb5955fdd11704e397104c6a0e0725eb17
+-   -0x3440f23a87f1950e7a88cd248fd270e92d1132c5
+-   -0x4ba3979955f52158c0e4e3378b18985475182ce2
+- #1 0x9a80d88c... acc=$25,418,607 month=$6,135,423 edge=5394bps
+- #2 0xe71cbf47... acc=$3,553,030 month=$315,202 edge=360bps
+- #3 0x218a65e2... acc=$11,290,241 month=$19,579,555 edge=11818bps
+- #4 0xd4758770... acc=$9,953,918 month=$7,273,770 edge=10152bps
+- #5 0x803d77ff... acc=$3,430,899 month=$1,516,457 edge=648bps
+- Current positions across the shortlist:
+-   0x9a80d88c... no open positions
+-   0xe71cbf47... 2 positions: LONG BTC x20, LONG ZEC x10
+-   0x218a65e2... 2 positions: SHORT BTC x8, SHORT ETH x10
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+-   0x803d77ff... 1 positions: SHORT WLFI x5
+
 ### 06:48 UTC — Position poll (Job B)
 - 1 signals (1 applied to the paper book)
 - CLOSED LONG NEAR x10 — 0xa9814360...
