@@ -1,26 +1,36 @@
 {
-  "account_value": 170439.926551,
+  "account_value": 123410.713538,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 24.76931,
       "entry_price": 47474.5,
-      "position_value_usd": 1106172.61529,
+      "position_value_usd": 1109566.01076,
       "leverage": 40,
-      "unrealized_pnl": 69740.199894,
-      "liquidation_price": 69680.9308106994
+      "unrealized_pnl": 66346.804424,
+      "liquidation_price": 69641.206369864
+    },
+    {
+      "coin": "NEAR",
+      "side": "SHORT",
+      "size": 5338.6,
+      "entry_price": 2.25207,
+      "position_value_usd": 12023.06106,
+      "leverage": 10,
+      "unrealized_pnl": -0.12624,
+      "liquidation_price": 113.4086010484
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 124.71,
       "entry_price": 798.4354,
-      "position_value_usd": 79891.196418,
+      "position_value_usd": 79890.834759,
       "leverage": 10,
-      "unrealized_pnl": 19681.683521,
-      "liquidation_price": 5432.8626550741
+      "unrealized_pnl": 19682.04518,
+      "liquidation_price": 5399.0131605744
     }
   ],
-  "timestamp_ms": 1797583673986
+  "timestamp_ms": 1797583978892
 }
