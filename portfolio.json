@@ -1,5 +1,5 @@
 {
-  "cash": 385.31505004637324,
+  "cash": 366.0492975440546,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3763,6 +3763,17 @@
       "margin": 13.93563847283094,
       "leverage": 3,
       "opened_at": "2026-12-17T07:17:53.348789+00:00"
+    },
+    "0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0:WLFI:SHORT": {
+      "trader": "0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0",
+      "coin": "WLFI",
+      "side": "SHORT",
+      "size": 8982.008479691225,
+      "entry_price": 0.0064347810000000005,
+      "notional": 57.79725750695599,
+      "margin": 19.265752502318662,
+      "leverage": 3,
+      "opened_at": "2026-12-18T07:22:29.040405+00:00"
     }
   },
   "equity_history": [
@@ -168180,7 +168191,12 @@
       "ts": "2026-12-18T07:17:54.855794+00:00",
       "equity": 10145.212628543088,
       "cash": 385.31505004637324
+    },
+    {
+      "ts": "2026-12-18T07:22:29.040508+00:00",
+      "equity": 10147.939955460934,
+      "cash": 366.0492975440546
     }
   ],
-  "last_processed_signal_index": 2297
+  "last_processed_signal_index": 2298
 }
