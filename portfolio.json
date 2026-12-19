@@ -1,5 +1,5 @@
 {
-  "cash": 250.44919735757347,
+  "cash": 275.150213083764,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3159,17 +3159,6 @@
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671108+00:00"
     },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:INJ:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "INJ",
-      "side": "SHORT",
-      "size": 10.692630122599189,
-      "entry_price": 4.853621975,
-      "notional": 51.89798453359437,
-      "margin": 17.29932817786479,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671119+00:00"
-    },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:SUI:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
       "coin": "SUI",
@@ -3279,17 +3268,6 @@
       "margin": 9.347866490695743,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671194+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:DOT:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "DOT",
-      "side": "SHORT",
-      "size": 47.082378379380756,
-      "entry_price": 0.565846935,
-      "notional": 26.641419498482872,
-      "margin": 8.880473166160957,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671198+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:TIA:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -3664,17 +3642,6 @@
       "margin": 1.3310963789495567,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671357+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:CHIP:SHORT": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "CHIP",
-      "side": "SHORT",
-      "size": 202.33074477460684,
-      "entry_price": 0.0187496205,
-      "notional": 3.7936246800062365,
-      "margin": 1.2645415600020788,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671360+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:GRAM:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -170298,7 +170265,12 @@
       "ts": "2026-12-19T17:23:07.765798+00:00",
       "equity": 9874.964210572718,
       "cash": 250.44919735757347
+    },
+    {
+      "ts": "2026-12-19T17:27:30.212807+00:00",
+      "equity": 9909.905020050113,
+      "cash": 275.150213083764
     }
   ],
-  "last_processed_signal_index": 2322
+  "last_processed_signal_index": 2325
 }
