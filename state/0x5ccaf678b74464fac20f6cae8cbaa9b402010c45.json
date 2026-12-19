@@ -1,15 +1,15 @@
 {
-  "account_value": 382515.730413,
+  "account_value": 379984.605183,
   "positions": [
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 1000.0,
       "entry_price": 1758.0,
-      "position_value_usd": 1562200.0,
+      "position_value_usd": 1562430.0,
       "leverage": 10,
-      "unrealized_pnl": 195800.0,
-      "liquidation_price": 2001.994768849
+      "unrealized_pnl": 195570.0,
+      "liquidation_price": 1999.4949585627
     },
     {
       "coin": "ARB",
@@ -19,47 +19,47 @@
       "position_value_usd": 115182.986984,
       "leverage": 10,
       "unrealized_pnl": 63895.926451,
-      "liquidation_price": 0.5127305768
+      "liquidation_price": 0.5102238725
     },
     {
       "coin": "SUI",
       "side": "SHORT",
       "size": 700000.0,
       "entry_price": 0.70094,
-      "position_value_usd": 420497.0,
+      "position_value_usd": 421064.0,
       "leverage": 10,
-      "unrealized_pnl": 70163.603083,
-      "liquidation_price": 1.2110374343
+      "unrealized_pnl": 69596.603083,
+      "liquidation_price": 1.2080591262
     },
     {
       "coin": "BCH",
       "side": "SHORT",
       "size": 700.0,
       "entry_price": 183.188,
-      "position_value_usd": 128548.0,
+      "position_value_usd": 128527.0,
       "leverage": 10,
-      "unrealized_pnl": -315.95218,
-      "liquidation_price": 793.9674343211
+      "unrealized_pnl": -294.95218,
+      "liquidation_price": 790.1491261687
     },
     {
       "coin": "AAVE",
       "side": "SHORT",
       "size": 569.47,
       "entry_price": 131.7,
-      "position_value_usd": 54652.60537,
+      "position_value_usd": 54657.7306,
       "leverage": 8,
-      "unrealized_pnl": 20346.62453,
-      "liquidation_price": 846.1934946429
+      "unrealized_pnl": 20341.4993,
+      "liquidation_price": 841.5458565299
     },
     {
       "coin": "TAO",
       "side": "SHORT",
       "size": 2500.0,
       "entry_price": 150.291,
-      "position_value_usd": 451550.0,
+      "position_value_usd": 453300.0,
       "leverage": 5,
-      "unrealized_pnl": -75821.14821,
-      "liquidation_price": 343.7438779004
+      "unrealized_pnl": -77571.14821,
+      "liquidation_price": 343.4313664487
     },
     {
       "coin": "VVV",
@@ -72,5 +72,5 @@
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1797699120244
+  "timestamp_ms": 1797699445411
 }
