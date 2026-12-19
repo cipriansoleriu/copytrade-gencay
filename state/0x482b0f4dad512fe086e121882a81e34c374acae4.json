@@ -1,36 +1,46 @@
 {
-  "account_value": 720710.915355,
+  "account_value": 723439.592368,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 103.34193,
       "entry_price": 45091.2,
-      "position_value_usd": 4728513.34908,
+      "position_value_usd": 4729030.05873,
       "leverage": 40,
-      "unrealized_pnl": -68699.887658,
-      "liquidation_price": 50391.6528239127
+      "unrealized_pnl": -69216.597308,
+      "liquidation_price": 50402.1206001628
+    },
+    {
+      "coin": "ETH",
+      "side": "LONG",
+      "size": 0.3654,
+      "entry_price": 1519.0,
+      "position_value_usd": 555.37146,
+      "leverage": 25,
+      "unrealized_pnl": 0.32886,
+      "liquidation_price": 0.0
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 10578790.0,
       "entry_price": 0.111836,
-      "position_value_usd": 606958.07625,
+      "position_value_usd": 614077.60192,
       "leverage": 3,
-      "unrealized_pnl": -576132.497307,
-      "liquidation_price": 0.002354092
+      "unrealized_pnl": -569012.971637,
+      "liquidation_price": 0.0029621946
     },
     {
       "coin": "HYPE",
       "side": "LONG",
       "size": 33256.93,
       "entry_price": 63.6993,
-      "position_value_usd": 2213913.8301,
+      "position_value_usd": 2210039.397755,
       "leverage": 10,
-      "unrealized_pnl": 95467.501015,
-      "liquidation_price": 51.2175835894
+      "unrealized_pnl": 91593.06867,
+      "liquidation_price": 51.0829753356
     }
   ],
-  "timestamp_ms": 1797639751430
+  "timestamp_ms": 1797640044162
 }
