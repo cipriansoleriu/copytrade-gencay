@@ -1,5 +1,5 @@
 {
-  "cash": 275.150213083764,
+  "cash": 287.5435914209309,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -2696,17 +2696,6 @@
       "margin": 24.909372469010552,
       "leverage": 3,
       "opened_at": "2026-11-25T07:16:56.720396+00:00"
-    },
-    "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:ASTER:LONG": {
-      "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
-      "coin": "ASTER",
-      "side": "LONG",
-      "size": 147.82548629160436,
-      "entry_price": 0.48023999999999994,
-      "notional": 70.99171153668007,
-      "margin": 23.663903845560025,
-      "leverage": 3,
-      "opened_at": "2026-11-25T07:16:56.720399+00:00"
     },
     "0xfce053a5e461683454bf37ad66d20344c0e3f4c0:ETH:SHORT": {
       "trader": "0xfce053a5e461683454bf37ad66d20344c0e3f4c0",
@@ -170845,7 +170834,12 @@
       "ts": "2026-12-20T03:03:19.606798+00:00",
       "equity": 10016.634770776926,
       "cash": 275.150213083764
+    },
+    {
+      "ts": "2026-12-20T03:07:05.613946+00:00",
+      "equity": 10021.494957966363,
+      "cash": 287.5435914209309
     }
   ],
-  "last_processed_signal_index": 2325
+  "last_processed_signal_index": 2326
 }
