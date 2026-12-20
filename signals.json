@@ -30314,5 +30314,57 @@
     "leverage": 11,
     "unrealized_pnl": 1598.941514,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-20T14:03:17.626750+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "DOGE",
+    "side": "SHORT",
+    "size": 1629807.0,
+    "entry_price": 0.069973,
+    "position_value_usd": 82883.834985,
+    "leverage": 10,
+    "unrealized_pnl": 31158.855916,
+    "liquidation_price": 0.388669611
+  },
+  {
+    "ts": "2026-12-20T14:03:17.626750+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "ADA",
+    "side": "SHORT",
+    "size": 47569.0,
+    "entry_price": 0.13255,
+    "position_value_usd": 6399.93326,
+    "leverage": 10,
+    "unrealized_pnl": -94.652383,
+    "liquidation_price": 11.7087294449
+  },
+  {
+    "ts": "2026-12-20T14:03:19.166550+00:00",
+    "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
+    "type": "CLOSED",
+    "coin": "DOGE",
+    "side": "SHORT",
+    "size": 968293.0,
+    "entry_price": 0.05814,
+    "position_value_usd": 49242.540515,
+    "leverage": 10,
+    "unrealized_pnl": 7054.272654,
+    "liquidation_price": 0.387634926
+  },
+  {
+    "ts": "2026-12-20T14:03:19.166550+00:00",
+    "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
+    "type": "CLOSED",
+    "coin": "ADA",
+    "side": "SHORT",
+    "size": 49540.0,
+    "entry_price": 0.12303,
+    "position_value_usd": 6665.1116,
+    "leverage": 10,
+    "unrealized_pnl": -570.2054,
+    "liquidation_price": 6.7171327518
   }
 ]
