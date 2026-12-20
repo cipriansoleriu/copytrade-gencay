@@ -1,24 +1,24 @@
 {
-  "account_value": 26719.040394,
+  "account_value": 24623.46187,
   "positions": [
     {
       "coin": "BTC",
-      "side": "LONG",
-      "size": 0.61882,
-      "entry_price": 43911.1,
-      "position_value_usd": 28772.0359,
+      "side": "SHORT",
+      "size": 0.17735,
+      "entry_price": 46502.0,
+      "position_value_usd": 8246.775,
       "leverage": 11,
-      "unrealized_pnl": 1598.941514,
-      "liquidation_price": 0.0
+      "unrealized_pnl": 0.3547,
+      "liquidation_price": 10942490.074864866
     },
     {
       "coin": "SOL",
       "side": "LONG",
       "size": 3942.11,
       "entry_price": 56.0345,
-      "position_value_usd": 235371.56177,
+      "position_value_usd": 235265.1248,
       "leverage": 11,
-      "unrealized_pnl": 14477.245447,
+      "unrealized_pnl": 14370.808477,
       "liquidation_price": 0.0
     },
     {
@@ -26,29 +26,29 @@
       "side": "SHORT",
       "size": 56299.0,
       "entry_price": 0.004984,
-      "position_value_usd": 230.431807,
+      "position_value_usd": 230.26291,
       "leverage": 10,
-      "unrealized_pnl": 50.162409,
-      "liquidation_price": 33.1901035462
+      "unrealized_pnl": 50.331306,
+      "liquidation_price": 33.1021808529
     },
     {
       "coin": "ZRO",
       "side": "SHORT",
       "size": 158.2,
       "entry_price": 1.6004,
-      "position_value_usd": 113.046556,
+      "position_value_usd": 112.704844,
       "leverage": 5,
-      "unrealized_pnl": 140.136724,
-      "liquidation_price": 11273.8795502701
+      "unrealized_pnl": 140.478436,
+      "liquidation_price": 11244.0113958338
     },
     {
       "coin": "HYPE",
       "side": "LONG",
       "size": 0.22,
       "entry_price": 64.432,
-      "position_value_usd": 14.533904,
+      "position_value_usd": 14.52198,
       "leverage": 8,
-      "unrealized_pnl": 0.358864,
+      "unrealized_pnl": 0.34694,
       "liquidation_price": 0.0
     },
     {
@@ -56,31 +56,31 @@
       "side": "SHORT",
       "size": 741.0,
       "entry_price": 0.005818,
-      "position_value_usd": 2.127411,
+      "position_value_usd": 2.12667,
       "leverage": 5,
-      "unrealized_pnl": 2.183929,
-      "liquidation_price": 2521.3783200411
+      "unrealized_pnl": 2.18467,
+      "liquidation_price": 2514.6984394036
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 0.45,
       "entry_price": 944.136,
-      "position_value_usd": 301.0905,
+      "position_value_usd": 301.4955,
       "leverage": 10,
-      "unrealized_pnl": 123.770724,
-      "liquidation_price": 4152533.996088889
+      "unrealized_pnl": 123.365724,
+      "liquidation_price": 4141535.3609523806
     },
     {
       "coin": "XMR",
       "side": "LONG",
       "size": 2.61,
       "entry_price": 311.964,
-      "position_value_usd": 970.4241,
+      "position_value_usd": 971.5725,
       "leverage": 5,
-      "unrealized_pnl": 156.19786,
+      "unrealized_pnl": 157.34626,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1797760323564
+  "timestamp_ms": 1797760667734
 }
