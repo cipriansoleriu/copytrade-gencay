@@ -2,6 +2,33 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-21
+
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 48447 traders fetched, 5 shortlisted
+- Shortlist change: +5 new, -5 dropped
+-   +0xb4a9964201c213af0c9c7f62af561813c9a2f1f7
+-   +0xfd6a531508649697c6e133adcb82efcd0c737737
+-   +0xebe837cd345469cbc5d6e1fd3d15ee5079ac885f
+-   +0x7a8081fd9665b489222a42a446ce6d2b512ce311
+-   +0x558072bed86151b5f992144785e4c4f8059f9c55
+-   -0x2d143da9d3af1bf62351477c5d007f95e7fdd8cf
+-   -0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9
+-   -0xd21d931890d27b6e7e2e668f27931e17698e90f1
+-   -0x6d7823cd5c3d9dcd63e6a8021b475e0c7c94b291
+-   -0x5f94a51948d2376ad34a6fadfa2544e651b74b96
+- #1 0xb4a99642... acc=$6,250,094 month=$512,026 edge=765bps
+- #2 0xfd6a5315... acc=$6,550,246 month=$1,494,313 edge=1593bps
+- #3 0xebe837cd... acc=$16,209,731 month=$5,284,112 edge=2355bps
+- #4 0x7a8081fd... acc=$709,812 month=$501,384 edge=775bps
+- #5 0x558072be... acc=$12,430,303 month=$1,224,947 edge=840bps
+- Current positions across the shortlist:
+-   0xb4a99642... 1 positions: LONG HYPE x10
+-   0xfd6a5315... 2 positions: LONG BTC x40, LONG HYPE x10
+-   0xebe837cd... no open positions
+-   0x7a8081fd... no open positions
+-   0x558072be... no open positions
+
 ## 2026-12-20
 
 ### 19:27 UTC — Position poll (Job B)
