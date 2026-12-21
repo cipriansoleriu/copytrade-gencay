@@ -30522,5 +30522,44 @@
     "leverage": 25,
     "unrealized_pnl": -173952.15875,
     "liquidation_price": 1267.618018891
+  },
+  {
+    "ts": "2026-12-21T19:22:36.443923+00:00",
+    "trader": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 1e-05,
+    "entry_price": 62944.2,
+    "position_value_usd": 0.44807,
+    "leverage": 20,
+    "unrealized_pnl": 0.181372,
+    "liquidation_price": 237781341475.85184
+  },
+  {
+    "ts": "2026-12-21T19:22:36.443923+00:00",
+    "trader": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+    "type": "CLOSED",
+    "coin": "FET",
+    "side": "LONG",
+    "size": 2822.0,
+    "entry_price": 0.090851,
+    "position_value_usd": 221.292774,
+    "leverage": 5,
+    "unrealized_pnl": -35.088913,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-21T19:22:36.443923+00:00",
+    "trader": "0x5bc43f38c2ddcd85857f218674cd384f172c3b0c",
+    "type": "CLOSED",
+    "coin": "AERO",
+    "side": "SHORT",
+    "size": 1.0,
+    "entry_price": 0.791467,
+    "position_value_usd": 0.38955,
+    "leverage": 3,
+    "unrealized_pnl": 0.401917,
+    "liquidation_price": 2063602.3570697142
   }
 ]
