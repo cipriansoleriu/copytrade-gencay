@@ -30561,5 +30561,31 @@
     "leverage": 3,
     "unrealized_pnl": 0.401917,
     "liquidation_price": 2063602.3570697142
+  },
+  {
+    "ts": "2026-12-22T00:32:51.489411+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "SOL",
+    "side": "LONG",
+    "size": 246.81,
+    "entry_price": 61.1437,
+    "position_value_usd": 14340.40143,
+    "leverage": 20,
+    "unrealized_pnl": -750.48934,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-22T00:32:52.631372+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "coin": "PENDLE",
+    "side": "SHORT",
+    "size": 455.0,
+    "entry_price": 1.875906,
+    "position_value_usd": 409.54823,
+    "leverage": 5,
+    "unrealized_pnl": 443.989244,
+    "liquidation_price": 1330.7970078601
   }
 ]
