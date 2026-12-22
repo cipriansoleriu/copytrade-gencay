@@ -1,14 +1,14 @@
 {
-  "account_value": 1479937.249662,
+  "account_value": 1479905.673435,
   "positions": [
     {
       "coin": "OP",
       "side": "LONG",
       "size": 3931.8,
       "entry_price": 0.05852,
-      "position_value_usd": 234.807096,
+      "position_value_usd": 235.043004,
       "leverage": 3,
-      "unrealized_pnl": 4.71816,
+      "unrealized_pnl": 4.954068,
       "liquidation_price": 0.0
     },
     {
@@ -16,19 +16,19 @@
       "side": "SHORT",
       "size": 189.0,
       "entry_price": 0.045028,
-      "position_value_usd": 8.923446,
+      "position_value_usd": 8.935542,
       "leverage": 3,
-      "unrealized_pnl": -0.413154,
-      "liquidation_price": 7415.8476585588
+      "unrealized_pnl": -0.42525,
+      "liquidation_price": 7414.4113668682
     },
     {
       "coin": "ADA",
       "side": "LONG",
       "size": 198.0,
       "entry_price": 0.13016,
-      "position_value_usd": 24.24906,
+      "position_value_usd": 24.24114,
       "leverage": 3,
-      "unrealized_pnl": -1.52262,
+      "unrealized_pnl": -1.53054,
       "liquidation_price": 0.0
     },
     {
@@ -39,16 +39,16 @@
       "position_value_usd": 0.40842,
       "leverage": 3,
       "unrealized_pnl": 0.07512,
-      "liquidation_price": 7007933.462209524
+      "liquidation_price": 7006576.106080952
     },
     {
       "coin": "ONDO",
       "side": "LONG",
       "size": 2.0,
       "entry_price": 0.150065,
-      "position_value_usd": 0.29854,
+      "position_value_usd": 0.29892,
       "leverage": 3,
-      "unrealized_pnl": -0.00159,
+      "unrealized_pnl": -0.00121,
       "liquidation_price": 0.0
     },
     {
@@ -56,39 +56,39 @@
       "side": "SHORT",
       "size": 310.518,
       "entry_price": 173.173,
-      "position_value_usd": 50347.38852,
+      "position_value_usd": 50359.80924,
       "leverage": 3,
-      "unrealized_pnl": 3426.170833,
-      "liquidation_price": 4470.6754683669
+      "unrealized_pnl": 3413.750113,
+      "liquidation_price": 4469.8809543467
     },
     {
       "coin": "ETHFI",
       "side": "SHORT",
       "size": 53201.1,
       "entry_price": 0.35709,
-      "position_value_usd": 18354.911511,
+      "position_value_usd": 18370.871841,
       "leverage": 3,
-      "unrealized_pnl": 643.05378,
-      "liquidation_price": 25.4925692904
+      "unrealized_pnl": 627.09345,
+      "liquidation_price": 25.4879984959
     },
     {
       "coin": "HBAR",
       "side": "SHORT",
       "size": 311102.0,
       "entry_price": 0.04686,
-      "position_value_usd": 13648.666944,
+      "position_value_usd": 13654.577882,
       "leverage": 3,
-      "unrealized_pnl": 929.664271,
-      "liquidation_price": 4.3443194949
+      "unrealized_pnl": 923.753333,
+      "liquidation_price": 4.3435055475
     },
     {
       "coin": "GRASS",
       "side": "LONG",
       "size": 60.9,
       "entry_price": 0.24776,
-      "position_value_usd": 18.23346,
+      "position_value_usd": 18.287052,
       "leverage": 3,
-      "unrealized_pnl": 3.144801,
+      "unrealized_pnl": 3.198393,
       "liquidation_price": 0.0
     },
     {
@@ -96,21 +96,31 @@
       "side": "LONG",
       "size": 0.16,
       "entry_price": 600.6199,
-      "position_value_usd": 96.024,
+      "position_value_usd": 95.9392,
       "leverage": 3,
-      "unrealized_pnl": -0.075199,
+      "unrealized_pnl": -0.159999,
       "liquidation_price": 0.0
+    },
+    {
+      "coin": "LIT",
+      "side": "SHORT",
+      "size": 1135.0,
+      "entry_price": 2.2052,
+      "position_value_usd": 2500.0645,
+      "leverage": 3,
+      "unrealized_pnl": 2.8375,
+      "liquidation_price": 1180.721365147
     },
     {
       "coin": "GRAM",
       "side": "SHORT",
       "size": 50.0,
       "entry_price": 0.77221,
-      "position_value_usd": 35.3995,
+      "position_value_usd": 35.4435,
       "leverage": 3,
-      "unrealized_pnl": 3.211,
-      "liquidation_price": 26758.2643213273
+      "unrealized_pnl": 3.167,
+      "liquidation_price": 26753.0825688364
     }
   ],
-  "timestamp_ms": 1797961015817
+  "timestamp_ms": 1797961378358
 }
