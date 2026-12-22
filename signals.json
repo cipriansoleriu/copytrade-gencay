@@ -31068,5 +31068,31 @@
     "leverage": 3,
     "unrealized_pnl": -0.49086,
     "liquidation_price": 51544.3957892143
+  },
+  {
+    "ts": "2026-12-22T23:18:24.577117+00:00",
+    "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+    "type": "CLOSED",
+    "coin": "HBAR",
+    "side": "SHORT",
+    "size": 9965.0,
+    "entry_price": 0.04686,
+    "position_value_usd": 464.72774,
+    "leverage": 3,
+    "unrealized_pnl": 2.235089,
+    "liquidation_price": 123.581336147
+  },
+  {
+    "ts": "2026-12-22T23:18:30.913783+00:00",
+    "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
+    "type": "CLOSED",
+    "coin": "LIT",
+    "side": "LONG",
+    "size": 5000.0,
+    "entry_price": 2.049833,
+    "position_value_usd": 11665.0,
+    "leverage": 5,
+    "unrealized_pnl": 1415.831238,
+    "liquidation_price": 0.0
   }
 ]

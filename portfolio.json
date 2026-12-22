@@ -1,5 +1,5 @@
 {
-  "cash": 221.7205246660773,
+  "cash": 244.17684134554256,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3676,17 +3676,6 @@
       "leverage": 3,
       "opened_at": "2026-12-19T07:17:36.874352+00:00"
     },
-    "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44:LIT:LONG": {
-      "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
-      "coin": "LIT",
-      "side": "LONG",
-      "size": 17.660249680088054,
-      "entry_price": 2.5468727999999996,
-      "notional": 44.97840955142496,
-      "margin": 14.99280318380832,
-      "leverage": 3,
-      "opened_at": "2026-12-19T07:17:36.874355+00:00"
-    },
     "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44:XMR:LONG": {
       "trader": "0xad227f63d34e7251c1d0ab65e64eeea07aee4e44",
       "coin": "XMR",
@@ -3818,17 +3807,6 @@
       "margin": 14.198665240393701,
       "leverage": 3,
       "opened_at": "2026-12-22T07:18:09.244370+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:HBAR:SHORT": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "HBAR",
-      "side": "SHORT",
-      "size": 913.317222466092,
-      "entry_price": 0.0443068355,
-      "notional": 40.466195935122045,
-      "margin": 13.488731978374014,
-      "leverage": 3,
-      "opened_at": "2026-12-22T07:18:09.244375+00:00"
     },
     "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66:XMR:SHORT": {
       "trader": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
@@ -174912,7 +174890,12 @@
       "ts": "2026-12-22T23:13:09.940491+00:00",
       "equity": 9825.464994586006,
       "cash": 221.7205246660773
+    },
+    {
+      "ts": "2026-12-22T23:18:34.199802+00:00",
+      "equity": 9822.514559613743,
+      "cash": 244.17684134554256
     }
   ],
-  "last_processed_signal_index": 2389
+  "last_processed_signal_index": 2391
 }
