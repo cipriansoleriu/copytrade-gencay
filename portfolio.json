@@ -1,5 +1,5 @@
 {
-  "cash": 348.6447216431722,
+  "cash": 243.47161220965097,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3807,6 +3807,83 @@
       "margin": 12.83164564180101,
       "leverage": 3,
       "opened_at": "2026-12-21T07:22:46.832721+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:OP:LONG": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "OP",
+      "side": "LONG",
+      "size": 891.8371090256925,
+      "entry_price": 0.058639304999999996,
+      "notional": 52.29670824647583,
+      "margin": 17.43223608215861,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244330+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:DOGE:SHORT": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "DOGE",
+      "side": "SHORT",
+      "size": 1057.3874406443585,
+      "entry_price": 0.0469854955,
+      "notional": 49.68187283415203,
+      "margin": 16.56062427805068,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244352+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:ADA:LONG": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "ADA",
+      "side": "LONG",
+      "size": 382.98511951610504,
+      "entry_price": 0.1232365875,
+      "notional": 47.197779192444436,
+      "margin": 15.732593064148146,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244359+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:ONDO:LONG": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "ONDO",
+      "side": "LONG",
+      "size": 290.2557156190183,
+      "entry_price": 0.1544772,
+      "notional": 44.83789023282222,
+      "margin": 14.94596341094074,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244365+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:TAO:SHORT": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "TAO",
+      "side": "SHORT",
+      "size": 0.2601550796530708,
+      "entry_price": 163.7330925,
+      "notional": 42.595995721181104,
+      "margin": 14.198665240393701,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244370+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:HBAR:SHORT": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "HBAR",
+      "side": "SHORT",
+      "size": 913.317222466092,
+      "entry_price": 0.0443068355,
+      "notional": 40.466195935122045,
+      "margin": 13.488731978374014,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244375+00:00"
+    },
+    "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66:XMR:SHORT": {
+      "trader": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+      "coin": "XMR",
+      "side": "SHORT",
+      "size": 0.10428707789095855,
+      "entry_price": 368.62559500000003,
+      "notional": 38.44288613836594,
+      "margin": 12.814295379455315,
+      "leverage": 3,
+      "opened_at": "2026-12-22T07:18:09.244393+00:00"
     }
   },
   "equity_history": [
@@ -173864,7 +173941,12 @@
       "ts": "2026-12-22T07:13:17.103918+00:00",
       "equity": 10053.68434315547,
       "cash": 348.6447216431722
+    },
+    {
+      "ts": "2026-12-22T07:18:09.244518+00:00",
+      "equity": 10055.179552401925,
+      "cash": 243.47161220965097
     }
   ],
-  "last_processed_signal_index": 2353
+  "last_processed_signal_index": 2369
 }
