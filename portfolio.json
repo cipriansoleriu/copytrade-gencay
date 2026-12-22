@@ -1,5 +1,5 @@
 {
-  "cash": 231.14883828609345,
+  "cash": 233.39002596429188,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3466,17 +3466,6 @@
       "margin": 2.1120152727016213,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671323+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:SKY:LONG": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "SKY",
-      "side": "LONG",
-      "size": 138.53355921283213,
-      "entry_price": 0.043449714,
-      "notional": 6.019243527199621,
-      "margin": 2.0064145090665404,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671327+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:ASTER:LONG": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -174827,7 +174816,12 @@
       "ts": "2026-12-22T21:47:51.633819+00:00",
       "equity": 9839.53767847067,
       "cash": 231.14883828609345
+    },
+    {
+      "ts": "2026-12-22T21:52:41.113651+00:00",
+      "equity": 9834.852281795642,
+      "cash": 233.39002596429188
     }
   ],
-  "last_processed_signal_index": 2386
+  "last_processed_signal_index": 2387
 }
