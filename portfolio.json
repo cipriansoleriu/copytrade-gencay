@@ -1,5 +1,5 @@
 {
-  "cash": 233.39002596429188,
+  "cash": 221.7205246660773,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3884,6 +3884,17 @@
       "margin": 11.43835802206261,
       "leverage": 3,
       "opened_at": "2026-12-22T21:13:16.691860+00:00"
+    },
+    "0x94dac1facdc4afd2614c3119447187b4143bc449:PUMP:SHORT": {
+      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
+      "coin": "PUMP",
+      "side": "SHORT",
+      "size": 13001.491055343477,
+      "entry_price": 0.002692653,
+      "notional": 35.00850389464378,
+      "margin": 11.669501298214593,
+      "leverage": 3,
+      "opened_at": "2026-12-22T22:03:10.972574+00:00"
     }
   },
   "equity_history": [
@@ -174826,7 +174837,12 @@
       "ts": "2026-12-22T21:58:07.617362+00:00",
       "equity": 9832.481728610852,
       "cash": 233.39002596429188
+    },
+    {
+      "ts": "2026-12-22T22:03:10.972658+00:00",
+      "equity": 9802.531026315743,
+      "cash": 221.7205246660773
     }
   ],
-  "last_processed_signal_index": 2387
+  "last_processed_signal_index": 2388
 }
