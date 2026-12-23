@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-23
 
+### 14:13 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- CLOSED LONG ZEC x10 — 0xc435249d...
+- Portfolio: $9,908.91 (-0.91%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 48562 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
