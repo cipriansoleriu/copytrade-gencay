@@ -1,44 +1,44 @@
 {
-  "account_value": 1010286.843631,
+  "account_value": 1012061.893989,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
-      "size": 117.96713,
-      "entry_price": 58327.8,
-      "position_value_usd": 5535607.57525,
+      "size": 118.39333,
+      "entry_price": 58286.8,
+      "position_value_usd": 5555843.79691,
       "leverage": 40,
-      "unrealized_pnl": 1345163.025774,
-      "liquidation_price": 60294.5082480033
+      "unrealized_pnl": 1344927.943914,
+      "liquidation_price": 60233.7230225327
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 1573.5188,
       "entry_price": 1848.75,
-      "position_value_usd": 2386854.932532,
+      "position_value_usd": 2386713.31584,
       "leverage": 25,
-      "unrealized_pnl": 522199.947453,
-      "liquidation_price": 2511.8356811772
+      "unrealized_pnl": 522341.564145,
+      "liquidation_price": 2510.6509956968
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 15831.82,
       "entry_price": 88.6057,
-      "position_value_usd": 930578.54778,
+      "position_value_usd": 931021.83874,
       "leverage": 20,
-      "unrealized_pnl": 472212.286681,
-      "liquidation_price": 157.1839103824
+      "unrealized_pnl": 471768.995721,
+      "liquidation_price": 157.1036407265
     },
     {
       "coin": "XRP",
       "side": "LONG",
       "size": 12873.0,
       "entry_price": 1.501292,
-      "position_value_usd": 9897.01986,
+      "position_value_usd": 9898.69335,
       "leverage": 20,
-      "unrealized_pnl": -9429.123189,
+      "unrealized_pnl": -9427.449699,
       "liquidation_price": 0.0
     },
     {
@@ -46,11 +46,11 @@
       "side": "LONG",
       "size": 18207.56,
       "entry_price": 69.2134,
-      "position_value_usd": 1232123.79276,
+      "position_value_usd": 1231504.73572,
       "leverage": 10,
-      "unrealized_pnl": -28084.396284,
+      "unrealized_pnl": -28703.453324,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1798062781793
+  "timestamp_ms": 1798063016276
 }
