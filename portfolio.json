@@ -1,5 +1,5 @@
 {
-  "cash": 311.18740952493084,
+  "cash": 295.6280390486843,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3829,6 +3829,17 @@
       "margin": 11.43835802206261,
       "leverage": 3,
       "opened_at": "2026-12-22T21:13:16.691860+00:00"
+    },
+    "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94:HYPE:LONG": {
+      "trader": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+      "coin": "HYPE",
+      "side": "LONG",
+      "size": 0.6729136268953415,
+      "entry_price": 69.36716625,
+      "notional": 46.678111428739626,
+      "margin": 15.559370476246542,
+      "leverage": 3,
+      "opened_at": "2026-12-24T07:22:55.659714+00:00"
     }
   },
   "equity_history": [
@@ -176771,7 +176782,12 @@
       "ts": "2026-12-24T07:18:16.073312+00:00",
       "equity": 9767.26101800581,
       "cash": 311.18740952493084
+    },
+    {
+      "ts": "2026-12-24T07:22:55.659812+00:00",
+      "equity": 9772.105990713084,
+      "cash": 295.6280390486843
     }
   ],
-  "last_processed_signal_index": 2399
+  "last_processed_signal_index": 2400
 }

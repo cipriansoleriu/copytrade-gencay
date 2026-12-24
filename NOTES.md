@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-24
 
+### 07:22 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- NEW LONG HYPE x10 — 0xb8ebd6ed...
+- Portfolio: $9,772.11 (-2.28%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 48719 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
