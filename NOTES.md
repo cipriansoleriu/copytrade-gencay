@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-24
+
+### 01:08 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED LONG ETH x20 — 0xa20fb0c9...
+- Portfolio: $9,809.57 (-1.90%)
+
 ## 2026-12-23
 
 ### 22:12 UTC — Position poll (Job B)
