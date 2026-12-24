@@ -1,5 +1,5 @@
 {
-  "cash": 295.6280390486843,
+  "cash": 347.57654693710845,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -2641,17 +2641,6 @@
       "margin": 34.12652385473452,
       "leverage": 3,
       "opened_at": "2026-11-23T07:17:02.811031+00:00"
-    },
-    "0xc435249d0e837efa5eb431ad74c9fa8889f2c905:XMR:SHORT": {
-      "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
-      "coin": "XMR",
-      "side": "SHORT",
-      "size": 0.18108903866982237,
-      "entry_price": 497.11132000000003,
-      "notional": 90.02141105068645,
-      "margin": 30.007137016895484,
-      "leverage": 3,
-      "opened_at": "2026-11-24T07:17:07.630528+00:00"
     },
     "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:BTC:SHORT": {
       "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
@@ -176787,7 +176776,12 @@
       "ts": "2026-12-24T07:22:55.659812+00:00",
       "equity": 9772.105990713084,
       "cash": 295.6280390486843
+    },
+    {
+      "ts": "2026-12-24T07:27:13.611218+00:00",
+      "equity": 9777.600610750724,
+      "cash": 347.57654693710845
     }
   ],
-  "last_processed_signal_index": 2400
+  "last_processed_signal_index": 2403
 }
