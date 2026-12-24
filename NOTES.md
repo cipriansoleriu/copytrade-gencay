@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-24
 
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 48719 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   +0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0
+-   +0xebe837cd345469cbc5d6e1fd3d15ee5079ac885f
+-   +0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94
+-   -0x6d7823cd5c3d9dcd63e6a8021b475e0c7c94b291
+-   -0x5d2822d7cf7f3aeefa3b92826645b5838b75caca
+-   -0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66
+-   -0x558072bed86151b5f992144785e4c4f8059f9c55
+- #1 0x9a80d88c... acc=$27,684,786 month=$9,376,546 edge=8487bps
+- #2 0x803d77ff... acc=$4,123,164 month=$2,517,487 edge=1755bps
+- #3 0xebe837cd... acc=$16,555,034 month=$2,172,534 edge=1451bps
+- #4 0xb8ebd6ed... acc=$20,728,706 month=$1,592,488 edge=285bps
+- #5 0xd21d9318... acc=$4,990,831 month=$1,635,679 edge=1288bps
+- Current positions across the shortlist:
+-   0x9a80d88c... no open positions
+-   0x803d77ff... 1 positions: SHORT WLFI x5
+-   0xebe837cd... no open positions
+-   0xb8ebd6ed... 1 positions: LONG HYPE x10
+-   0xd21d9318... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
+
 ### 04:23 UTC — Position poll (Job B)
 - 1 signals (1 applied to the paper book)
 - CLOSED SHORT TAO x3 — 0x94dac1fa...
