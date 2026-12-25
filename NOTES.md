@@ -4,11 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-25
 
-### 22:47 UTC — Position poll (Job B)
+### 22:50 UTC — Position poll (Job B)
 - 2 signals (1 applied to the paper book)
 - CLOSED SHORT BTC x40 — 0x482b0f4d...
 - CLOSED SHORT SPX x5 — 0xc2ba3e05...
-- Portfolio: $9,508.38 (-4.92%)
+- Portfolio: $9,516.23 (-4.84%)
 
 ### 21:47 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
