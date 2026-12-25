@@ -2,6 +2,27 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-25
+
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 48910 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+-   +0xfd6a531508649697c6e133adcb82efcd0c737737
+-   +0xe676708ea7611c93ee106b1d7a2c6f721fc10c18
+-   -0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0
+-   -0xebe837cd345469cbc5d6e1fd3d15ee5079ac885f
+- #1 0xfd6a5315... acc=$6,168,208 month=$805,706 edge=1080bps
+- #2 0x9a80d88c... acc=$27,939,276 month=$10,905,412 edge=9871bps
+- #3 0xe676708e... acc=$796,102 month=$184,655 edge=160bps
+- #4 0xb8ebd6ed... acc=$21,197,356 month=$2,996,444 edge=537bps
+- #5 0xd21d9318... acc=$5,289,801 month=$2,040,533 edge=1676bps
+- Current positions across the shortlist:
+-   0xfd6a5315... 2 positions: LONG BTC x40, LONG HYPE x10
+-   0x9a80d88c... no open positions
+-   0xe676708e... 16 positions: LONG BTC x40, LONG ETH x25, LONG ATOM x5, LONG SOL x20, LONG LTC x10, LONG DOGE x10, LONG kPEPE x10, LONG XRP x20, LONG COMP x5, LONG ZRO x5, LONG DOT x10, LONG ADA x10, LONG PENDLE x5, LONG NEAR x10, LONG PENGU x5, LONG GRAM x5
+-   0xb8ebd6ed... 1 positions: LONG HYPE x10
+-   0xd21d9318... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
+
 ## 2026-12-24
 
 ### 19:22 UTC — Position poll (Job B)
