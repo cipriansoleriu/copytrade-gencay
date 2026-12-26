@@ -31666,5 +31666,31 @@
     "leverage": 3,
     "unrealized_pnl": -22.478764,
     "liquidation_price": 94.8384154893
+  },
+  {
+    "ts": "2026-12-26T03:58:03.790102+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "AVAX",
+    "side": "SHORT",
+    "size": 1662.51,
+    "entry_price": 5.9329,
+    "position_value_usd": 9685.617009,
+    "leverage": 10,
+    "unrealized_pnl": 177.88857,
+    "liquidation_price": 428.6790631314
+  },
+  {
+    "ts": "2026-12-26T03:58:03.790102+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "coin": "SPX",
+    "side": "SHORT",
+    "size": 43894.4,
+    "entry_price": 0.42382,
+    "position_value_usd": 11756.676096,
+    "leverage": 5,
+    "unrealized_pnl": 6847.045889,
+    "liquidation_price": 15.5555116692
   }
 ]
