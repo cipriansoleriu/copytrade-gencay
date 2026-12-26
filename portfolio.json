@@ -1,5 +1,5 @@
 {
-  "cash": 174.4036369681738,
+  "cash": 189.0697953205364,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3719,17 +3719,6 @@
       "margin": 15.732593064148146,
       "leverage": 3,
       "opened_at": "2026-12-22T07:18:09.244359+00:00"
-    },
-    "0x94dac1facdc4afd2614c3119447187b4143bc449:ONDO:LONG": {
-      "trader": "0x94dac1facdc4afd2614c3119447187b4143bc449",
-      "coin": "ONDO",
-      "side": "LONG",
-      "size": 290.2557156190183,
-      "entry_price": 0.1544772,
-      "notional": 44.83789023282222,
-      "margin": 14.94596341094074,
-      "leverage": 3,
-      "opened_at": "2026-12-22T07:18:09.244365+00:00"
     },
     "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66:XMR:SHORT": {
       "trader": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
@@ -180336,7 +180325,12 @@
       "ts": "2026-12-26T17:32:57.347402+00:00",
       "equity": 9543.909556686365,
       "cash": 174.4036369681738
+    },
+    {
+      "ts": "2026-12-26T17:37:42.725604+00:00",
+      "equity": 9546.3348998714,
+      "cash": 189.0697953205364
     }
   ],
-  "last_processed_signal_index": 2440
+  "last_processed_signal_index": 2441
 }
