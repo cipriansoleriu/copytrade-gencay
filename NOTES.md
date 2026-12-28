@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-28
+
+### 05:07 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED LONG INIT x3 — 0xad227f63...
+- Portfolio: $9,473.78 (-5.26%)
+
 ## 2026-12-27
 
 ### 21:09 UTC — Position poll (Job B)
