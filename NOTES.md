@@ -4,6 +4,13 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-28
 
+### 07:22 UTC — Position poll (Job B)
+- 3 signals (2 applied to the paper book)
+- NEW SHORT HYPE x10 — 0xf02d028f...
+- CLOSED LONG HYPE x10 — 0xf02d028f...
+- NEW LONG PUMP x1 — 0xf59acc1f...
+- Portfolio: $9,530.22 (-4.70%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 48831 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped
