@@ -1,5 +1,5 @@
 {
-  "cash": 125.43276515528507,
+  "cash": 153.3589770640807,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -2993,17 +2993,6 @@
       "margin": 21.120511697825798,
       "leverage": 3,
       "opened_at": "2026-12-13T07:17:28.340395+00:00"
-    },
-    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZRO:SHORT": {
-      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
-      "coin": "ZRO",
-      "side": "SHORT",
-      "size": 78.23953850283982,
-      "entry_price": 0.659620025,
-      "notional": 51.60836634323167,
-      "margin": 17.202788781077224,
-      "leverage": 3,
-      "opened_at": "2026-12-13T07:17:28.340432+00:00"
     },
     "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
       "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
@@ -184598,7 +184587,12 @@
       "ts": "2026-12-29T18:38:19.665142+00:00",
       "equity": 9450.99280036987,
       "cash": 125.43276515528507
+    },
+    {
+      "ts": "2026-12-29T18:43:35.073855+00:00",
+      "equity": 9448.909514100862,
+      "cash": 153.3589770640807
     }
   ],
-  "last_processed_signal_index": 2461
+  "last_processed_signal_index": 2462
 }
