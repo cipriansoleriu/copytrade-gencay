@@ -2,6 +2,31 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-29
+
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 48930 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x6dbde1a1e0f199b0252e593a422b9340af03075a
+-   +0xa8cde6a19789e4d7964ce0e3da14aa29291d7275
+-   +0xd21d931890d27b6e7e2e668f27931e17698e90f1
+-   +0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   -0x5f94a51948d2376ad34a6fadfa2544e651b74b96
+-   -0xf59acc1f974ef52367497ac89963cd9412d50b3b
+-   -0x03ef8f736498047c3349bb2c18311d1bb4a79054
+-   -0x880ac484a1743862989a441d6d867238c7aa311c
+- #1 0xf02d028f... acc=$10,200,388 month=$2,889,098 edge=1961bps
+- #2 0x6dbde1a1... acc=$14,722,363 month=$1,307,174 edge=2209bps
+- #3 0xa8cde6a1... acc=$9,536,085 month=$1,447,015 edge=910bps
+- #4 0xd21d9318... acc=$5,885,138 month=$2,583,447 edge=3843bps
+- #5 0x9a80d88c... acc=$27,815,653 month=$9,151,394 edge=9700bps
+- Current positions across the shortlist:
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0x6dbde1a1... 1 positions: LONG PURR x3
+-   0xa8cde6a1... 1 positions: LONG HYPE x10
+-   0xd21d9318... 3 positions: LONG HYPE x5, LONG VVV x3, LONG ZEC x5
+-   0x9a80d88c... no open positions
+
 ## 2026-12-28
 
 ### 15:53 UTC — Position poll (Job B)
