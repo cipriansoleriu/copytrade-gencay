@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-29
 
+### 07:22 UTC — Position poll (Job B)
+- 1 signals (1 applied to the paper book)
+- NEW LONG PURR x3 — 0x6dbde1a1...
+- Portfolio: $9,449.80 (-5.50%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 48930 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
