@@ -1,5 +1,5 @@
 {
-  "cash": 153.3589770640807,
+  "cash": 124.91184531230041,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -4005,6 +4005,50 @@
       "margin": 6.601724481857109,
       "leverage": 3,
       "opened_at": "2026-12-29T07:22:52.737077+00:00"
+    },
+    "0x9b678cbb6bd8949f335501fd825c352a765cd655:HYPE:LONG": {
+      "trader": "0x9b678cbb6bd8949f335501fd825c352a765cd655",
+      "coin": "HYPE",
+      "side": "LONG",
+      "size": 0.35285718164255797,
+      "entry_price": 65.19308025,
+      "notional": 23.003846559612107,
+      "margin": 7.667948853204035,
+      "leverage": 3,
+      "opened_at": "2026-12-30T07:17:56.504783+00:00"
+    },
+    "0x9b678cbb6bd8949f335501fd825c352a765cd655:ZEC:LONG": {
+      "trader": "0x9b678cbb6bd8949f335501fd825c352a765cd655",
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 0.02334211352764733,
+      "entry_price": 936.2328825,
+      "notional": 21.853654231631502,
+      "margin": 7.284551410543834,
+      "leverage": 3,
+      "opened_at": "2026-12-30T07:17:56.504806+00:00"
+    },
+    "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e:HYPE:SHORT": {
+      "trader": "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e",
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 0.3187722193452974,
+      "entry_price": 65.12791975,
+      "notional": 20.760971520049928,
+      "margin": 6.920323840016643,
+      "leverage": 3,
+      "opened_at": "2026-12-30T07:17:56.504813+00:00"
+    },
+    "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e:ZEC:SHORT": {
+      "trader": "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e",
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 0.021087334254558346,
+      "entry_price": 935.2971175,
+      "notional": 19.722922944047433,
+      "margin": 6.574307648015811,
+      "leverage": 3,
+      "opened_at": "2026-12-30T07:17:56.504818+00:00"
     }
   },
   "equity_history": [
@@ -185342,7 +185386,12 @@
       "ts": "2026-12-30T07:13:27.031324+00:00",
       "equity": 9376.305109539288,
       "cash": 153.3589770640807
+    },
+    {
+      "ts": "2026-12-30T07:17:56.504901+00:00",
+      "equity": 9375.887982673034,
+      "cash": 124.91184531230041
     }
   ],
-  "last_processed_signal_index": 2464
+  "last_processed_signal_index": 2468
 }

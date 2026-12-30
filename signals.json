@@ -32043,5 +32043,57 @@
     "leverage": 5,
     "unrealized_pnl": 16036.10738,
     "liquidation_price": 982.3144773688
+  },
+  {
+    "ts": "2026-12-30T07:17:41.104692+00:00",
+    "trader": "0x9b678cbb6bd8949f335501fd825c352a765cd655",
+    "type": "NEW",
+    "coin": "HYPE",
+    "side": "LONG",
+    "size": 4500.0,
+    "entry_price": 60.81,
+    "position_value_usd": 293260.5,
+    "leverage": 10,
+    "unrealized_pnl": 19615.12991,
+    "liquidation_price": 23.2208771535
+  },
+  {
+    "ts": "2026-12-30T07:17:41.104692+00:00",
+    "trader": "0x9b678cbb6bd8949f335501fd825c352a765cd655",
+    "type": "NEW",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 500.0,
+    "entry_price": 691.5019,
+    "position_value_usd": 468020.0,
+    "leverage": 10,
+    "unrealized_pnl": 122269.039025,
+    "liquidation_price": 558.5068943811
+  },
+  {
+    "ts": "2026-12-30T07:17:41.322570+00:00",
+    "trader": "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e",
+    "type": "NEW",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 2500.0,
+    "entry_price": 63.0399,
+    "position_value_usd": 162922.5,
+    "leverage": 6,
+    "unrealized_pnl": -5322.608058,
+    "liquidation_price": 150.4427910103
+  },
+  {
+    "ts": "2026-12-30T07:17:41.322570+00:00",
+    "trader": "0x6e4d47dad1e97833f4ecb0ef56347ba8e6fd1c0e",
+    "type": "NEW",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 100.0,
+    "entry_price": 736.8648,
+    "position_value_usd": 93604.0,
+    "leverage": 5,
+    "unrealized_pnl": -19917.515753,
+    "liquidation_price": 3067.8847752571
   }
 ]

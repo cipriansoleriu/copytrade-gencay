@@ -4,6 +4,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-30
 
+### 07:17 UTC — Position poll (Job B)
+- 4 signals (4 applied to the paper book)
+- NEW LONG HYPE x10 — 0x9b678cbb...
+- NEW LONG ZEC x10 — 0x9b678cbb...
+- NEW SHORT HYPE x6 — 0x6e4d47da...
+- NEW SHORT ZEC x5 — 0x6e4d47da...
+- Portfolio: $9,375.89 (-6.24%)
+
 ### 07:15 UTC — Daily refresh (Job A)
 - Leaderboard: 48878 traders fetched, 5 shortlisted
 - Shortlist change: +5 new, -5 dropped
