@@ -1,5 +1,5 @@
 {
-  "cash": 138.33477370505585,
+  "cash": 145.151155884378,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3224,17 +3224,6 @@
       "margin": 6.201565618889947,
       "leverage": 3,
       "opened_at": "2026-12-14T07:17:51.671227+00:00"
-    },
-    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:CAKE:LONG": {
-      "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
-      "coin": "CAKE",
-      "side": "LONG",
-      "size": 11.91589586713639,
-      "entry_price": 1.4091042,
-      "notional": 16.79073891314453,
-      "margin": 5.596912971048177,
-      "leverage": 3,
-      "opened_at": "2026-12-14T07:17:51.671235+00:00"
     },
     "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69:PEOPLE:SHORT": {
       "trader": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
@@ -186259,7 +186248,12 @@
       "ts": "2026-12-30T22:08:00.205999+00:00",
       "equity": 9460.15163057226,
       "cash": 138.33477370505585
+    },
+    {
+      "ts": "2026-12-30T22:13:06.097186+00:00",
+      "equity": 9431.417347594997,
+      "cash": 145.151155884378
     }
   ],
-  "last_processed_signal_index": 2475
+  "last_processed_signal_index": 2476
 }
