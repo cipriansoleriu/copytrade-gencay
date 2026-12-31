@@ -1,5 +1,5 @@
 {
-  "cash": 172.83882292233707,
+  "cash": 155.9870376874092,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3950,6 +3950,28 @@
       "margin": 6.574307648015811,
       "leverage": 3,
       "opened_at": "2026-12-30T07:17:56.504818+00:00"
+    },
+    "0x28595150c2e47d8291d994883fac8fe501efd3d8:BTC:LONG": {
+      "trader": "0x28595150c2e47d8291d994883fac8fe501efd3d8",
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 0.0005081203393273815,
+      "entry_price": 51022.99875,
+      "notional": 25.925823438350562,
+      "margin": 8.641941146116855,
+      "leverage": 3,
+      "opened_at": "2026-12-31T07:22:40.537563+00:00"
+    },
+    "0x28595150c2e47d8291d994883fac8fe501efd3d8:ZEC:LONG": {
+      "trader": "0x28595150c2e47d8291d994883fac8fe501efd3d8",
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 0.02363064425688095,
+      "entry_price": 1042.270875,
+      "notional": 24.62953226643303,
+      "margin": 8.20984408881101,
+      "leverage": 3,
+      "opened_at": "2026-12-31T07:22:40.537575+00:00"
     }
   },
   "equity_history": [
@@ -186727,7 +186749,12 @@
       "ts": "2026-12-31T07:19:30.722358+00:00",
       "equity": 9296.510124478564,
       "cash": 172.83882292233707
+    },
+    {
+      "ts": "2026-12-31T07:22:40.537638+00:00",
+      "equity": 9292.484267330832,
+      "cash": 155.9870376874092
     }
   ],
-  "last_processed_signal_index": 2489
+  "last_processed_signal_index": 2491
 }
