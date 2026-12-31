@@ -1,5 +1,5 @@
 {
-  "cash": 168.45529905179592,
+  "cash": 174.83691354239116,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x08c14b32c8a48894e4b933090ebcc9ce33b21135:ARB:LONG": {
@@ -3939,17 +3939,6 @@
       "margin": 6.949183665112746,
       "leverage": 1,
       "opened_at": "2026-12-28T07:22:52.395834+00:00"
-    },
-    "0x6dbde1a1e0f199b0252e593a422b9340af03075a:PURR:LONG": {
-      "trader": "0x6dbde1a1e0f199b0252e593a422b9340af03075a",
-      "coin": "PURR",
-      "side": "LONG",
-      "size": 264.7489074183161,
-      "entry_price": 0.074807385,
-      "notional": 19.805173445571327,
-      "margin": 6.601724481857109,
-      "leverage": 3,
-      "opened_at": "2026-12-29T07:22:52.737077+00:00"
     },
     "0x9b678cbb6bd8949f335501fd825c352a765cd655:HYPE:LONG": {
       "trader": "0x9b678cbb6bd8949f335501fd825c352a765cd655",
@@ -186611,7 +186600,12 @@
       "ts": "2026-12-31T04:38:00.908255+00:00",
       "equity": 9295.939034548921,
       "cash": 168.45529905179592
+    },
+    {
+      "ts": "2026-12-31T04:43:25.848690+00:00",
+      "equity": 9291.181626002019,
+      "cash": 174.83691354239116
     }
   ],
-  "last_processed_signal_index": 2482
+  "last_processed_signal_index": 2483
 }
