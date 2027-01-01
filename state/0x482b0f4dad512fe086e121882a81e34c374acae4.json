@@ -1,46 +1,36 @@
 {
-  "account_value": 443489.032553,
+  "account_value": 395877.207385,
   "positions": [
     {
       "coin": "BTC",
       "side": "LONG",
       "size": 165.99724,
       "entry_price": 49890.0,
-      "position_value_usd": 8013184.76652,
+      "position_value_usd": 7962887.6028,
       "leverage": 40,
-      "unrealized_pnl": -268417.53708,
-      "liquidation_price": 47262.7440815494
+      "unrealized_pnl": -318714.7008,
+      "liquidation_price": 47039.5408173219
     },
     {
       "coin": "PURR",
       "side": "LONG",
       "size": 10578790.0,
       "entry_price": 0.111836,
-      "position_value_usd": 834296.27335,
+      "position_value_usd": 832804.66396,
       "leverage": 3,
-      "unrealized_pnl": -348794.300207,
-      "liquidation_price": 0.0600798518
-    },
-    {
-      "coin": "HYPE",
-      "side": "LONG",
-      "size": 10089.22,
-      "entry_price": 65.9304,
-      "position_value_usd": 725868.9329,
-      "leverage": 10,
-      "unrealized_pnl": 60681.712032,
-      "liquidation_price": 54.6672105449
+      "unrealized_pnl": -350285.909597,
+      "liquidation_price": 0.0614226279
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 781.59,
       "entry_price": 710.8133,
-      "position_value_usd": 790031.172,
+      "position_value_usd": 784560.042,
       "leverage": 10,
-      "unrealized_pnl": -234466.5402,
-      "liquidation_price": 1212.5906696667
+      "unrealized_pnl": -228995.4102,
+      "liquidation_price": 1189.6518996429
     }
   ],
-  "timestamp_ms": 1798838266623
+  "timestamp_ms": 1798838596290
 }
