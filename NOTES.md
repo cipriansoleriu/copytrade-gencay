@@ -4,6 +4,31 @@ _Auto-generated. Newest entry at top._
 
 ## 2027-01-01
 
+### 07:15 UTC — Daily refresh (Job A)
+- Leaderboard: 49163 traders fetched, 5 shortlisted
+- Shortlist change: +5 new, -5 dropped
+-   +0x6859da14835424957a1e6b397d8026b1d9ff7e1e
+-   +0xfed48bed01c65792bb969fcfb9240211f4ee769f
+-   +0x33b7e8a405bfc66107726ed68019d4d10dcbf0af
+-   +0xba4a366fb9fe27eb74d1c71500380589fa89aa5d
+-   +0x5f94a51948d2376ad34a6fadfa2544e651b74b96
+-   -0xd21d931890d27b6e7e2e668f27931e17698e90f1
+-   -0x6f4bf82ad0bbeead5f2b3c6740308e5751f2700d
+-   -0x015354106478dda69c4aae3c0cf801290b738052
+-   -0xf02d028ffeddc120a3ec59602a6617303ca55eb3
+-   -0x28595150c2e47d8291d994883fac8fe501efd3d8
+- #1 0x6859da14... acc=$7,932,224 month=$3,221,605 edge=802bps
+- #2 0xfed48bed... acc=$2,346,727 month=$693,841 edge=698bps
+- #3 0x33b7e8a4... acc=$27,329,140 month=$1,830,865 edge=975bps
+- #4 0xba4a366f... acc=$279,034 month=$396,550 edge=84bps
+- #5 0x5f94a519... acc=$7,729,184 month=$781,466 edge=967bps
+- Current positions across the shortlist:
+-   0x6859da14... 21 positions: SHORT BTC x35, SHORT ETH x25, SHORT SOL x20, SHORT AVAX x10, SHORT SUI x10, SHORT WLD x10, SHORT JUP x10, SHORT ENA x10, SHORT PURR x3, SHORT HYPE x10, SHORT VIRTUAL x5, SHORT FARTCOIN x5, SHORT SPX x5, SHORT VVV x3, LONG XPL x5, SHORT ZEC x10, SHORT MON x5, SHORT LIT x5, SHORT CASHCAT x3, SHORT PONS x3, SHORT XTEN x3
+-   0xfed48bed... no open positions
+-   0x33b7e8a4... 6 positions: LONG BTC x20, SHORT AVAX x10, SHORT WLD x10, SHORT HYPE x2, SHORT ZEC x10, SHORT LIT x2
+-   0xba4a366f... no open positions
+-   0x5f94a519... 22 positions: SHORT ATOM x5, SHORT ARB x10, SHORT SUI x10, SHORT XRP x20, SHORT APT x10, SHORT DOT x10, SHORT ADA x10, LONG NEAR x10, SHORT FIL x5, SHORT ONDO x9, SHORT STRK x5, LONG ETHFI x5, LONG ENA x10, LONG GRASS x3, SHORT ALGO x5, LONG HYPE x10, SHORT TRUMP x8, LONG VVV x3, LONG SYRUP x3, LONG PUMP x10, SHORT WLFI x5, LONG LIT x5
+
 ### 02:48 UTC — Position poll (Job B)
 - 1 signals (1 applied to the paper book)
 - CLOSED LONG BTC x20 — 0x5d2822d7...
