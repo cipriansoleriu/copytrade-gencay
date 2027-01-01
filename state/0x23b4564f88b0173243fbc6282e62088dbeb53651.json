@@ -1,26 +1,36 @@
 {
-  "account_value": 328186.050536,
+  "account_value": 335277.659573,
   "positions": [
+    {
+      "coin": "TAO",
+      "side": "SHORT",
+      "size": 290.0,
+      "entry_price": 143.755,
+      "position_value_usd": 41693.3,
+      "leverage": 5,
+      "unrealized_pnl": -4.10306,
+      "liquidation_price": 4630.1166939937
+    },
     {
       "coin": "PURR",
       "side": "SHORT",
       "size": 1647576.0,
       "entry_price": 0.079878,
-      "position_value_usd": 130043.17368,
+      "position_value_usd": 129384.14328,
       "leverage": 3,
-      "unrealized_pnl": 1562.001114,
-      "liquidation_price": 0.8244480127
+      "unrealized_pnl": 2221.031514,
+      "liquidation_price": 0.823075543
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 39688.43,
       "entry_price": 65.7974,
-      "position_value_usd": 2821966.43829,
+      "position_value_usd": 2814306.5713,
       "leverage": 10,
-      "unrealized_pnl": -210570.13466,
-      "liquidation_price": 105.4902280878
+      "unrealized_pnl": -202910.26767,
+      "liquidation_price": 105.2523726448
     }
   ],
-  "timestamp_ms": 1798844287822
+  "timestamp_ms": 1798844553780
 }
