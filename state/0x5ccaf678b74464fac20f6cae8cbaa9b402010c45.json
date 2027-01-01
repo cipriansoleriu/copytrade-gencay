@@ -1,76 +1,76 @@
 {
-  "account_value": 567916.913325,
+  "account_value": 567002.660334,
   "positions": [
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 1000.0,
       "entry_price": 1758.0,
-      "position_value_usd": 1592700.0,
+      "position_value_usd": 1594700.0,
       "leverage": 10,
-      "unrealized_pnl": 165300.0,
-      "liquidation_price": 2225.0452766961
+      "unrealized_pnl": 163300.0,
+      "liquidation_price": 2226.4150892
     },
     {
       "coin": "ARB",
       "side": "SHORT",
       "size": 1057889.3,
       "entry_price": 0.16927,
-      "position_value_usd": 98849.176192,
+      "position_value_usd": 98891.491764,
       "leverage": 10,
-      "unrealized_pnl": 80229.737243,
-      "liquidation_price": 0.6741040343
+      "unrealized_pnl": 80187.421671,
+      "liquidation_price": 0.6735653517
     },
     {
       "coin": "SUI",
       "side": "SHORT",
       "size": 700000.0,
       "entry_price": 0.70094,
-      "position_value_usd": 384489.0,
+      "position_value_usd": 385357.0,
       "leverage": 10,
-      "unrealized_pnl": 106171.603083,
-      "liquidation_price": 1.426810384
+      "unrealized_pnl": 105303.603083,
+      "liquidation_price": 1.4271758381
     },
     {
       "coin": "BCH",
       "side": "SHORT",
       "size": 700.0,
       "entry_price": 183.188,
-      "position_value_usd": 128107.0,
+      "position_value_usd": 128135.0,
       "leverage": 10,
-      "unrealized_pnl": 125.04782,
-      "liquidation_price": 1060.5503839864
+      "unrealized_pnl": 97.04782,
+      "liquidation_price": 1059.7158380735
     },
     {
       "coin": "AAVE",
       "side": "SHORT",
       "size": 569.47,
       "entry_price": 131.7,
-      "position_value_usd": 53228.3609,
+      "position_value_usd": 53347.9496,
       "leverage": 8,
-      "unrealized_pnl": 21770.869,
-      "liquidation_price": 1172.1541603429
+      "unrealized_pnl": 21651.2803,
+      "liquidation_price": 1171.2891570257
     },
     {
       "coin": "TAO",
       "side": "SHORT",
       "size": 2500.0,
       "entry_price": 150.291,
-      "position_value_usd": 383950.0,
+      "position_value_usd": 382750.0,
       "leverage": 5,
-      "unrealized_pnl": -8221.14821,
-      "liquidation_price": 388.12261172
+      "unrealized_pnl": -7021.14821,
+      "liquidation_price": 387.4088694487
     },
     {
       "coin": "VVV",
       "side": "LONG",
       "size": 13000.0,
       "entry_price": 16.3973,
-      "position_value_usd": 458315.0,
+      "position_value_usd": 459264.0,
       "leverage": 3,
-      "unrealized_pnl": 245148.807116,
+      "unrealized_pnl": 246097.807116,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1798783096892
+  "timestamp_ms": 1798783420575
 }
