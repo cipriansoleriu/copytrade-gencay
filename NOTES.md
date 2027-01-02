@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2027-01-02
 
+### 07:16 UTC — Daily refresh (Job A)
+- Leaderboard: 49091 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d
+-   +0xfb1898bb5955fdd11704e397104c6a0e0725eb17
+-   +0x389bc420bc8d09d463c0afd8674107000dc1a93b
+-   +0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66
+-   -0xfed48bed01c65792bb969fcfb9240211f4ee769f
+-   -0x33b7e8a405bfc66107726ed68019d4d10dcbf0af
+-   -0xba4a366fb9fe27eb74d1c71500380589fa89aa5d
+-   -0x5f94a51948d2376ad34a6fadfa2544e651b74b96
+- #1 0x6859da14... acc=$8,772,091 month=$3,512,436 edge=877bps
+- #2 0xe187055f... acc=$7,008,175 month=$1,546,356 edge=1023bps
+- #3 0xfb1898bb... acc=$2,785,673 month=$1,908,103 edge=865bps
+- #4 0x389bc420... acc=$3,759,350 month=$364,304 edge=476bps
+- #5 0x77375a8c... acc=$47,752,798 month=$3,509,842 edge=609bps
+- Current positions across the shortlist:
+-   0x6859da14... 21 positions: SHORT BTC x35, SHORT ETH x25, SHORT SOL x20, SHORT AVAX x10, SHORT SUI x10, SHORT WLD x10, SHORT JUP x10, SHORT ENA x10, SHORT PURR x3, SHORT HYPE x10, SHORT VIRTUAL x5, SHORT FARTCOIN x5, SHORT SPX x5, SHORT VVV x3, LONG XPL x5, SHORT ZEC x10, SHORT MON x5, SHORT LIT x5, SHORT CASHCAT x3, SHORT PONS x3, SHORT XTEN x3
+-   0xe187055f... 3 positions: SHORT BTC x40, SHORT HYPE x10, SHORT LIT x5
+-   0xfb1898bb... 3 positions: SHORT BTC x40, SHORT ETH x25, SHORT HYPE x10
+-   0x389bc420... 1 positions: LONG HYPE x10
+-   0x77375a8c... 2 positions: SHORT AAVE x10, SHORT XMR x5
+
 ### 06:22 UTC — Position poll (Job B)
 - 1 signals (0 applied to the paper book)
 - CLOSED SHORT BNB x10 — 0xe06508f3...
