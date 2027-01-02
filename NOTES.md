@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2027-01-02
+
+### 00:27 UTC — Position poll (Job B)
+- 1 signals (0 applied to the paper book)
+- CLOSED LONG BTC x40 — 0x482b0f4d...
+- Portfolio: $9,347.13 (-6.53%)
+
 ## 2027-01-01
 
 ### 21:47 UTC — Position poll (Job B)
